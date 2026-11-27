@@ -14,3 +14,5 @@ Assuming we have a good hash function, we can build a MAC from it.
 ## Prepend the Key
 Hash key message.
 If hash is truly random, then this is perfectly fine. But most hash functions are based on Merkle-Damgard, which is strong, but not perfect, and in this case, fails.
+
+Merkle-Damgard - 
