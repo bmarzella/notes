@@ -39,12 +39,14 @@
             "id": "58024db74d2c9940",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "cryptography/symmetric-cryptography/notes/0-lecture-notes.pdf"
+                "file": "cryptography/symmetric-cryptography/notes/6-linear-feedback-shift-registers.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "0-lecture-notes"
+              "icon": "lucide-file",
+              "title": "6-linear-feedback-shift-registers"
             }
           }
         ],
@@ -271,6 +273,7 @@
   },
   "active": "58024db74d2c9940",
   "lastOpenFiles": [
+    "cryptography/symmetric-cryptography/notes/0-lecture-notes.pdf",
     "cryptography/symmetric-cryptography/notes/3. perfect-cryptosystems.md",
     "cryptography/symmetric-cryptography/notes/2. historical-cryptosystems.md",
     "cryptography/symmetric-cryptography/labs/1-differential-cryptoanalysis.md",
@@ -306,7 +309,6 @@
     "cryptography/symmetric-cryptography/coursework/2026-2027summative.pdf",
     "applied-security/labs/fuzzing.md",
     "cryptography/symmetric-cryptography/coursework",
-    "applied-security/labs/memory-exploitation.md",
     "images/Pasted image 20261106161951.png",
     "images/Pasted image 20261023133313.png",
     "applied-security/lectures/Pasted image 20261021093217.png",
