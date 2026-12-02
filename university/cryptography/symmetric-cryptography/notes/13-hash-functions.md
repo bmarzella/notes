@@ -68,19 +68,7 @@ Only consider functions where domain > range:
 - Makes collisions inevitable
 ## Security Notions
 *Hard means cannot be done within polynomial time.*
-From strongest to weakest, stronger implying the weaker:
-### Collision Resistance
-It is hard to find any two inputs with the same output.
-### Second-Preimage Resistance (Targeted Collision Resistance)
-Given one input $x$, it should be hard to find $x'$ such that $H_{k}(x) = H_{k}(x')$
-##### Second-Preimage Resistance Game:
-
-![[Pasted image 20261202124758.png]]
-
-1. Generate random key $k$
-2. Pick input of arbitrary size $x$
-3. Pass $x$ to adversary
-4. It should take $O(2^n)$ operations for adversary to find $x'$ such that 
+From weakest to strongest, stronger implying the weaker:
 ### Preimage Resistance (One-Way Property)
 Given a hash value, $y$, it should be hard to find any input $x$ such that $H(x) = y$
 ##### Preimage Resistance Game:
@@ -92,7 +80,20 @@ Given a hash value, $y$, it should be hard to find any input $x$ such that $H(x)
 3. Find hash of input
 4. Pass output to adversary and have them guess the input
 5. It should take $O(2^n)$ operations for the adversary to successfully find any $x'$ ($x'$ does not necessarily $= x$) such that $H_k(x') = H_k(x) = y$ 
+### Second-Preimage Resistance (Targeted Collision Resistance)
+Given one input $x$, it should be hard to find $x'$ such that $H_{k}(x) = H_{k}(x')$
+##### Second-Preimage Resistance Game:
 
+![[Pasted image 20261202124758.png]]
+
+1. Generate random key $k$
+2. Pick input of arbitrary size $x$
+3. Pass $x$ to adversary
+4. It should take $O(2^n)$ operations for adversary to find $x'$ such that $H_{k}(x) = H_{k}(x')$ and $x \neq x'$
+
+This differs from preimage as the adversary
+### Collision Resistance
+It is hard to find any two inputs with the same output.
 ## Topic 4: Attack Complexity & The Birthday Paradox
 
 ### Preimage / Second-Preimage Brute-Force Complexity
