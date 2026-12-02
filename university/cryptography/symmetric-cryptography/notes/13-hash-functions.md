@@ -179,7 +179,13 @@ This highlights the difference between the worse and average case, we can invent
 
 1. It is the strongest security notion - implies the others under reasonable assumptions
 2. Most demanding requirement, birthday paradox makes it the hardest to achieve
-3. Critical for digital signatures, collision attacks can be usd to fo
+3. Critical for digital signatures, collision attacks can be used to forge them
+4. Important for integrity protection, prevents substitution attacks
+
+Some applications only require weaker notions:
+1. Key derivation often only needs preimage resistance
+2. For password hashing, second-preimage resistance is sufficient
+3. Proof of work for cy
 
 ### Practical Applications & Security Levels
 ```[cite: 2, 3]
