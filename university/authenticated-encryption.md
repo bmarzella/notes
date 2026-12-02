@@ -11,4 +11,5 @@ Previously
 
 - Essentially the same as the MAC game, but adversary produces a ciphertext and a tag instead of plaintext and a tag.
 - If the adversary's message decrypts successfully with a valid tag from a plaintext that they didn't query, then they win.
-- 
+
+A scheme is Authenticated Encryption secure if it wins the game above and 
