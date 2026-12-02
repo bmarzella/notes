@@ -82,7 +82,8 @@ From strongest to weakest, stronger implying the weaker:
 1. Generate a random key
 2. Pick an input of arbitrary size
 3. Find hash of input
-4. 
+4. Pass output to adversary and have them guess the input
+5. If the adversary can successfully find $x'$ such that $H_k(x)' = H_{k(x) = y}$ 
 
 
 ## Topic 4: Attack Complexity & The Birthday Paradox
