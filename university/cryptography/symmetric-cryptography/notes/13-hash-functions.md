@@ -171,7 +171,9 @@ $$
 1. Collision resistance holds because $G$ is defined to be collision resistant
 2. Preimage resistance is broken because any the only thing done to an input fulfilling the first condition is prepending a 0, so it is trivial to find the input from the output (just strip the 0)
 
-This doesn't bre
+This doesn't break any lemma because the probability that the challenge $y$ for the preimage security game starts with 0 is negligible.
+
+
 
 
 ### Practical Applications & Security Levels
