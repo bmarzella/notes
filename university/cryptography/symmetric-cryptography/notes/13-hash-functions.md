@@ -136,6 +136,7 @@ We can generalise this to hash functions:
 ## Relationships Between Security Notions
 
 ### Second-Preimage Resistance $\implies$ Preimage Resistance
+
 >**Lemma:** For every adversary A that wins the preimage game, we can construct an adversary B that wins the second-preimage game.
 
 Proof idea:
@@ -147,6 +148,7 @@ Proof idea:
 
 **If we can break second-preimage resistance, we can certainly break the weaker preimage resistance**.
 ### Collision Resistance $\implies$ Second-Preimage Resistance
+
 > **Lemma:** For every adversary A that wins the second-preimage game, we can construct an adversary B that wins the collision game.
 
 1. B runs collision adversary A internally
@@ -167,7 +169,7 @@ H(x) = \begin{cases}
 $$
 *If input $x$ happens to $n$ bits long, prepend 0, otherwise $x$ through $G$ and prepend 1 to the result.*
 1. Collision resistance holds because $G$ is defined to be collision resistant
-2. Preimage resistance is broken, as for any output 
+2. Preimage resistance is broken, as for any input fulfilling the first condition, 
 
 
 ### Practical Applications & Security Levels
