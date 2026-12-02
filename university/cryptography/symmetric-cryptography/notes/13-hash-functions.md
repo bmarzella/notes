@@ -4,7 +4,7 @@
 ## Hash Function Basics & Definitions
 
 ### Definition
-
+A hash function can take any input 
 
 ### Domain vs. Range
 
