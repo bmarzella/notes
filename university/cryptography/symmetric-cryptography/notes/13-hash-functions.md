@@ -185,7 +185,14 @@ This highlights the difference between the worse and average case, we can invent
 Some applications only require weaker notions:
 1. Key derivation often only needs preimage resistance
 2. For password hashing, second-preimage resistance is sufficient
-3. Proof of work for cy
+3. Proof of work may use entirely different security models
+
+It is standard practice to design for collision resistance, as it:
+1. Provides a margin of security
+2. Enables the widest range of use
+3. Simplifies security analysis
+
+*When*
 
 ### Practical Applications & Security Levels
 ```[cite: 2, 3]
