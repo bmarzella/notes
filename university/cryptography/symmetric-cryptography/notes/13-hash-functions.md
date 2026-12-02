@@ -140,8 +140,12 @@ We can generalise this to hash functions:
 
 Proof idea:
 1. B receives challenge input $x$ in second-preimage game
-2. B computes H
-3. 
+2. B computes H(x) = y and hands it to A
+3. A returns x' such that H(x') = H(x) = y
+4. Since H has essentially infinite domain, its highly likely that $x \neq x'$
+5. Therefore, B wins second-preimage game.
+
+**If we can break secon**
 ### Collision Resistance -> Second-Preimage Resistance
 
 ### Separations & Counterexamples
