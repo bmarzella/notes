@@ -141,15 +141,17 @@ We can generalise this to hash functions:
 Proof idea:
 1. B receives challenge input $x$ in second-preimage game
 2. B computes H(x) = y and hands it to A
-3. A returns x' such that H(x') = H(x) = y
+3. A returns x' such that $H(x') = H(x) = y$
 4. Since H has essentially infinite domain, its highly likely that $x \neq x'$
 5. Therefore, B wins second-preimage game.
 
 **If we can break second-preimage resistance, we can certainly break the weaker preimage resistance**.
 ### Collision Resistance $\implies$ Second-Preimage Resistance
-> **Lemma:** For every adversary A that wins the second-preimage game, we can construct an adversary B that wins the colision game.
+> **Lemma:** For every adversary A that wins the second-preimage game, we can construct an adversary B that wins the collision game.
 
-1. B runs colision adversary A internally
+1. B runs collision adversary A internally
+2. When A needs challenge x for its game, B chooses a random x from domain and hands it over
+3. A returns x' such that $H(x') = H(x) $
 
 ### Separations & Counterexamples
 
