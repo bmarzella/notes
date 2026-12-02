@@ -27,7 +27,6 @@ Prioritise security over speed, collision handling isn't an option. Goal is to p
 ## Types of Hash Functions
 ### Keyed Hash Functions
 
-
 ### Unkeyed Hash Functions
 
 ### Fixed-Length (Compression Functions) vs. Variable-Length
