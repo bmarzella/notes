@@ -130,6 +130,8 @@ We can generalise this to hash functions:
 ![[Pasted image 20261202130526.png]]
 ### Output Size & Security Parameter Requirements
 
+![[Pasted image 20261202130746.png]]
+
 
 ## Topic 5: Relationships Between Security Notions & Applications
 
