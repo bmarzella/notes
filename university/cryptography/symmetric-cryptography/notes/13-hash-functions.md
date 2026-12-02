@@ -101,10 +101,12 @@ It is hard to find any two distinct inputs $x$ and $x'$ such that $H(x) = H(x')$
 1. Generate random key $k$
 2. Should take $O(2^{\frac{n}{2}})$ operations to find $x$ and $x'$ such that $H_{k}(x) = H_{k}(x')$
 
-Adversary has freedom to choose both inputs. Must have a larger output 
-## Topic 4: Attack Complexity & The Birthday Paradox
+Adversary has freedom to choose both inputs. Must have a larger output size to maintain this level of security due to the birthday attack (next heading).
+## Attack Complexity & The Birthday Paradox
 
-### Preimage / Second-Preimage Brute-Force Complexity
+### Preimage Attack Strategy 
+
+/ Second-Preimage Brute-Force Complexity
 
 ### Collision Attack Complexity
 
