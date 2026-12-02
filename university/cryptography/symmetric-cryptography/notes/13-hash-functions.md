@@ -17,9 +17,11 @@ Hashes can be thought of like fingerprints for data, a short, unique (seemingly)
 - Hash key to decide where to store pair
 - O(1) lookup as you can just hash the key to find where value is stored
 - Ideally, hash function has minimal collisions for the types of values we expect to store
-**Collision Handling
-1. store them all at that location
-2. 
+##### Collision Handling
+If multiple keys hash to the same location, we can use:
+1. **Chaining:** Store them all at that same location
+2. **Open Addressing**: Store each subsequent collision at the next free slot
+
 ### Cryptographic Hash Functions
 
 
