@@ -17,4 +17,4 @@ If hash is truly random, then this is perfectly fine. But most hash functions ar
 
 Merkle-Damgard - 
 
-1. assume they mak a query on MAC oracle, so they know H(k1 | m) (don't know parameters, only result)
+1. assume they mark a query on MAC oracle, so they know H(k1 | m) (don't know parameters, only result)
