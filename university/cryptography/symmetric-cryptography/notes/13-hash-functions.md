@@ -9,7 +9,8 @@
 
 Hashes can be thought of like fingerprints for data, a short, unique (seemingly) identifier. 
 ### Functions vs. Permutations
-
+1. Functions 
+2. Permutations require domain (input space) and range (output space) to be identical in size and are bijective (one)
 ### Hash Tables vs. Cryptographic Hash Functions
 
 
