@@ -99,7 +99,7 @@ It is hard to find any two distinct inputs $x$ and $x'$ such that $H(x) = H(x')$
 ![[Pasted image 20261202125254.png]]
 
 1. Generate random key $k$
-2. Should take $O\left( 2^{n\frac2} \right)$
+2. Should take $O(2^{\frac{n}{2}})$
 ## Topic 4: Attack Complexity & The Birthday Paradox
 
 ### Preimage / Second-Preimage Brute-Force Complexity
