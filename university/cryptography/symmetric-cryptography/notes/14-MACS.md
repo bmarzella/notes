@@ -21,3 +21,4 @@ Merkle-Damgard -
 Merkle Damgard splits the input into blocks, final one being an "extension" block. However, we can use that extension block to hash a new message, so by running our oracle, grabbing the extension block and then hashing a new message on that gives the hash without knowing the key.
 
 ## Append the Key
+Processing m || k means that the output block doesn't include the key?
