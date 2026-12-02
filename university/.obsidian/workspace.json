@@ -39,14 +39,12 @@
             "id": "58024db74d2c9940",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "cryptography/symmetric-cryptography/notes/2. historical-cryptosystems.md",
-                "mode": "source",
-                "source": false
+                "file": "cryptography/symmetric-cryptography/notes/0-lecture-notes.pdf"
               },
-              "icon": "lucide-file",
-              "title": "2. historical-cryptosystems"
+              "icon": "lucide-file-text",
+              "title": "0-lecture-notes"
             }
           }
         ],
@@ -273,10 +271,10 @@
   },
   "active": "58024db74d2c9940",
   "lastOpenFiles": [
-    "cryptography/symmetric-cryptography/labs/1-differential-cryptoanalysis.md",
     "cryptography/symmetric-cryptography/notes/3. perfect-cryptosystems.md",
-    "cryptography/symmetric-cryptography/notes/4. semantic-security.md",
     "cryptography/symmetric-cryptography/notes/2. historical-cryptosystems.md",
+    "cryptography/symmetric-cryptography/labs/1-differential-cryptoanalysis.md",
+    "cryptography/symmetric-cryptography/notes/4. semantic-security.md",
     "cryptography/symmetric-cryptography/notes/1. intro-to-crypto.md",
     "cryptography/symmetric-cryptography/notes/10-psuedorandom-functions.md",
     "cryptography/symmetric-cryptography/notes/8-attacking-block-ciphers.md",
