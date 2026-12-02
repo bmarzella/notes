@@ -136,7 +136,12 @@ We can generalise this to hash functions:
 ## Relationships Between Security Notions
 
 ### Second-Preimage Resistance $\implies$ Preimage Resistance
->**Lemma:** For every adversary A 
+>**Lemma:** For every adversary A that wins the preimage game, we can construct an adversary B that wins the second-preimage game.
+
+Proof idea:
+1. B receives challenge input $x$ in second-preimage game
+2. B computes H
+3. 
 ### Collision Resistance -> Second-Preimage Resistance
 
 ### Separations & Counterexamples
