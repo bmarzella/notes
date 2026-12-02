@@ -71,7 +71,7 @@ Only consider functions where domain > range:
 From weakest to strongest, stronger implying the weaker:
 ### Preimage Resistance (One-Way Property)
 Given a hash value, $y$, it should be hard to find any input $x$ such that $H(x) = y$
-##### Preimage Resistance Game:
+#### Preimage Resistance Game:
 
 ![[Pasted image 20261202124212.png]]
 
@@ -82,7 +82,7 @@ Given a hash value, $y$, it should be hard to find any input $x$ such that $H(x)
 5. It should take $O(2^n)$ operations for the adversary to successfully find any $x'$ ($x'$ does not necessarily $= x$) such that $H_k(x') = H_k(x) = y$ 
 ### Second-Preimage Resistance (Targeted Collision Resistance)
 Given one input $x$, it should be hard to find $x'$ such that $H_{k}(x) = H_{k}(x')$
-##### Second-Preimage Resistance Game:
+#### Second-Preimage Resistance Game:
 
 ![[Pasted image 20261202124758.png]]
 
@@ -93,7 +93,10 @@ Given one input $x$, it should be hard to find $x'$ such that $H_{k}(x) = H_{k}(
 
 This differs from preimage as the adversary receives a specific input $x$, whereas preimage, adversary is given a hash and must find any $x$.
 ### Collision Resistance
-I
+It is hard to find any two distinct inputs $x$ and $x'$ such that $H(x) = H(x')$.
+
+#### Collision Resistance Game
+
 ## Topic 4: Attack Complexity & The Birthday Paradox
 
 ### Preimage / Second-Preimage Brute-Force Complexity
