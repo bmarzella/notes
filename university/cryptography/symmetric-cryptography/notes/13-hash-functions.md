@@ -105,8 +105,10 @@ Adversary has freedom to choose both inputs. Must have a larger output size to m
 ## Attack Complexity & The Birthday Paradox
 
 ### Preimage Attack Strategy 
-
-/ Second-Preimage Brute-Force Complexity
+1. Try random inputs x1, x2 ...
+2. Compute H(x1), H(x2)...
+3. Stop when H(xi) = target value
+4. After q queries, probability of suecces is $\frac{q}{2}$
 
 ### Collision Attack Complexity
 
