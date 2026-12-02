@@ -16,3 +16,5 @@ Hash key message.
 If hash is truly random, then this is perfectly fine. But most hash functions are based on Merkle-Damgard, which is strong, but not perfect, and in this case, fails.
 
 Merkle-Damgard - 
+
+1. assume they mak a query on MAC oracle, so they know H(k1 | m) (don't know parameters, only result)
