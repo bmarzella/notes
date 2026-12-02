@@ -1,0 +1,1 @@
+Sometimes we want some things to be public, like identity on the blockchain, for example
