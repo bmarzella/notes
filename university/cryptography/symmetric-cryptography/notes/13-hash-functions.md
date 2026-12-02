@@ -165,7 +165,8 @@ H(x) = \begin{cases}
 1 \parallel G(x) & \text{otherwise} 
 \end{cases}
 $$
-1. Collision resistance holds because $G$ is defined to be collision resist
+1. Collision resistance holds because $G$ is defined to be collision resistant
+2. Preimage resistance is broken, as for any output 
 
 
 ### Practical Applications & Security Levels
