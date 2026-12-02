@@ -26,4 +26,6 @@ Processing m || k means that the output block doesn't include the key?
 
 ## HMAC Construction
 1. First hash key and message
-2. 
+2. XOR something dont think its particularly important
+3. Then we hash key and result of above
+4. Effectively the same as the key on both sides
