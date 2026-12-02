@@ -37,7 +37,8 @@ Polynomial time algorithm that takes a key and input string and gives an output 
 	- Also forces them to rebuild every time a new *k* is selected
 - Can use the same function with different keys rather that having to use an entirely new function
 - Makes theoretical analysis (security proof through games) simpler
-	- For un-hashed, theoretically the adversary could just hardcode a collision
+	- For un-hashed, theoretically the adversary could just return a known collision
+	- In a security game, key is generated at the start, so there are no known collisions
 ### Unkeyed Hash Functions
 
 ### Fixed-Length (Compression Functions) vs. Variable-Length
