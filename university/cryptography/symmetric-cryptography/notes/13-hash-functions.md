@@ -31,9 +31,9 @@ Polynomial time algorithm that takes a key and input string and gives an output 
 - Key is generally public
 - Thus, security must hold even when the key is known
 - In this way, they are different from MACs where key secrecy is essential
-
 ##### Why use keys?
-
+- Prevents pre-computing attacks (i think i get the gist but what are these)
+- Ca
 ### Unkeyed Hash Functions
 
 ### Fixed-Length (Compression Functions) vs. Variable-Length
