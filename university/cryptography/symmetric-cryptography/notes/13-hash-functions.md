@@ -48,9 +48,10 @@ Deterministic function that takes any input and returns a fixed length output ha
 In practice, most cryptographic hash functions are unkeyed, they are simpler to use and implement. Examples include SHA-256, SHA-3, MD5 (broken) and SHA-1 (deprecated). Thus, **unkeyed hash functions are more practically relevant**.
 ### Fixed-Length  
 Compression function:
-- Takes an input of fixed length $n'$ where $n' > n$
+- Takes an input of fixed length $n'$ 
 - Outputs a hash of fixed length $n$
-- 
+- where $n' > n$
+- For example, $H: \{0,1\}^{512} \rightarrow \{0,1\}^{256}$
 ### Variable-Length
 
 
