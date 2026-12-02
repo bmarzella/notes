@@ -27,7 +27,8 @@ Prioritise security over speed, collision handling isn't an option. Goal is to p
 ## Types of Hash Functions
 ### Keyed Hash Functions
 Polynomial time algorithm that takes a key and input string and gives an output hash.
-- Deterministic for a fixed key k 
+- Deterministic for a fixed key *k* 
+- Key is generally pu
 ### Unkeyed Hash Functions
 
 ### Fixed-Length (Compression Functions) vs. Variable-Length
