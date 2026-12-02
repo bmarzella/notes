@@ -167,9 +167,9 @@ H(x) = \begin{cases}
 1 \parallel G(x) & \text{otherwise} 
 \end{cases}
 $$
-*If input $x$ happens to $n$ bits long, prepend 0, otherwise $x$ through $G$ and prepend 1 to the result.*
+*If input $x$ happens to $n$ bits long, prepend 0 and output, otherwise run $x$ through $G$ and prepend 1 to the result.*
 1. Collision resistance holds because $G$ is defined to be collision resistant
-2. Preimage resistance is broken, as for any input fulfilling the first condition, 
+2. Preimage resistance is broken because any the only thing done to an input fulfilling the first condition is 
 
 
 ### Practical Applications & Security Levels
