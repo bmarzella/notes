@@ -46,7 +46,10 @@ Deterministic function that takes any input and returns a fixed length output ha
 - Completely public and standardised
 
 In practice, most cryptographic hash functions are unkeyed, they are simpler to use and implement. Examples include SHA-256, SHA-3, MD5 (broken) and SHA-1 (deprecated). Thus, **unkeyed hash functions are more practically relevant**.
-### Fixed-Length (Compression Functions) vs. Variable-Length
+### Fixed-Length  
+Compression function:
+- Ta
+### Variable-Length
 
 
 ## Topic 3: Security Notions
