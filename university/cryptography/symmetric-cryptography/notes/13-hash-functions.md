@@ -72,9 +72,11 @@ From strongest to weakest, stronger implying the weaker:
 ### Collision Resistance
 **It is hard to find any two inputs with the same output.**
 ### Second-Preimage Resistance (Targeted Collision Resistance)
-**Given an input, it is hard to find a different input with the same output.**
+Given one input $x$, it should be hard to find $x'$ such that $H_{k}(x) = H_{k}(x')$
+
+
 ### Preimage Resistance (One-Way Property)
-**Given a hash value, $y$, it should be hard to find any input $x$ such that $H(x) = y$**
+Given a hash value, $y$, it should be hard to find any input $x$ such that $H(x) = y$
 ##### Pre-image Resistance Game:
 
 ![[Pasted image 20261202124212.png]]
@@ -84,7 +86,6 @@ From strongest to weakest, stronger implying the weaker:
 3. Find hash of input
 4. Pass output to adversary and have them guess the input
 5. It should take $O(2^n)$ operations for the adversary to successfully find any $x'$ ($x'$ does not necessarily $= x$) such that $H_k(x') = H_k(x) = y$ 
-
 
 ## Topic 4: Attack Complexity & The Birthday Paradox
 
