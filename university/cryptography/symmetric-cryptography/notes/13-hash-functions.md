@@ -40,7 +40,12 @@ Polynomial time algorithm that takes a key and input string and gives an output 
 	- For un-hashed, theoretically the adversary could just return a known collision
 	- In a security game, key is generated at the start, so there are no known collisions
 ### Unkeyed Hash Functions
-
+Deterministic function that takes any input and returns a fixed length output hash.
+- No key required
+- Same input always produces same output
+- Completely public and standardised
+This is the practical preference:
+- Most 
 ### Fixed-Length (Compression Functions) vs. Variable-Length
 
 
