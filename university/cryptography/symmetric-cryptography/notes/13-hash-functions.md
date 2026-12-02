@@ -44,8 +44,8 @@ Deterministic function that takes any input and returns a fixed length output ha
 - No key required
 - Same input always produces same output
 - Completely public and standardised
-This is the practical preference:
-- Most 
+
+In practice, most cryptographic hash functions are unkeyed, they are simpler to use and implement. Examples include SHA-256, SHA-3, MD5 (broken) and SHA-1 (deprecated). Thus, **unkeyed hash functions are more practically relevant**.
 ### Fixed-Length (Compression Functions) vs. Variable-Length
 
 
