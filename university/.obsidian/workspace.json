@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "cryptography/symmetric-cryptography/notes/7-block-ciphers.md",
+                "file": "cryptography/symmetric-cryptography/notes/8-attacking-block-ciphers.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "7-block-ciphers"
+              "title": "8-attacking-block-ciphers"
             }
           }
         ],
@@ -273,9 +273,10 @@
   },
   "active": "58024db74d2c9940",
   "lastOpenFiles": [
-    "cryptography/symmetric-cryptography/notes/9-aes.md",
     "cryptography/symmetric-cryptography/notes/7-block-ciphers.md",
     "cryptography/symmetric-cryptography/notes/6-linear-feedback-shift-registers.md",
+    "cryptography/symmetric-cryptography/notes/8-attacking-block-ciphers.md",
+    "cryptography/symmetric-cryptography/notes/9-aes.md",
     "cryptography/symmetric-cryptography/notes/0-lecture-notes.pdf",
     "cryptography/symmetric-cryptography/notes/3. perfect-cryptosystems.md",
     "cryptography/symmetric-cryptography/notes/2. historical-cryptosystems.md",
@@ -283,7 +284,6 @@
     "cryptography/symmetric-cryptography/notes/4. semantic-security.md",
     "cryptography/symmetric-cryptography/notes/1. intro-to-crypto.md",
     "cryptography/symmetric-cryptography/notes/10-psuedorandom-functions.md",
-    "cryptography/symmetric-cryptography/notes/8-attacking-block-ciphers.md",
     "cryptography/symmetric-cryptography/notes/5. psuedorandom-generators-and-stream-ciphers.md",
     "cryptography/symmetric-cryptography/notes/13-random-oracle.md",
     "cryptography/symmetric-cryptography/notes/11-message-authentication-codes.md",
