@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "cryptography/symmetric-cryptography/notes/13-hash-functions.md",
+                "file": "cryptography/symmetric-cryptography/to-do.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "13-hash-functions"
+              "title": "to-do"
             }
           }
         ]
@@ -101,8 +101,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 303.8999938964844,
-    "collapsed": true
+    "width": 303.8999938964844
   },
   "right": {
     "id": "6746306fa571459e",
@@ -232,15 +231,15 @@
   },
   "active": "10986fddf72cf15f",
   "lastOpenFiles": [
-    "slides/hash_functions_lecture_10(1).pdf",
+    "images/Pasted image 20261202124212.png",
     "cryptography/symmetric-cryptography/notes/13-hash-functions.md",
-    "Pasted image 20261202130758.png",
-    "Pasted image 20261202130746.png",
-    "Pasted image 20261202130526.png",
-    "Pasted image 20261202130449.png",
-    "Pasted image 20261202125254.png",
-    "Pasted image 20261202124758.png",
-    "Pasted image 20261202124212.png",
+    "slides/hash_functions_lecture_10(1).pdf",
+    "images/Pasted image 20261202130758.png",
+    "images/Pasted image 20261202130746.png",
+    "images/Pasted image 20261202130526.png",
+    "images/Pasted image 20261202130449.png",
+    "images/Pasted image 20261202125254.png",
+    "images/Pasted image 20261202124758.png",
     "slides/authenticated_encryption_lecture_14.pdf",
     "slides/random_oracles_lecture_13.pdf",
     "cryptography/symmetric-cryptography/notes/12-MACS.md",

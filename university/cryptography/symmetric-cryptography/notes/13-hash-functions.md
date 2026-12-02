@@ -1,6 +1,5 @@
 ![[hash_functions_lecture_10(1).pdf]]
 # Hash Functions
-
 ## Hash Function Basics
 ### Definition
 - A hash function can take any input and produces a fixed-length output. 
