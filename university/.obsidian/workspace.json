@@ -232,6 +232,8 @@
   },
   "active": "10986fddf72cf15f",
   "lastOpenFiles": [
+    "slides/hash_functions_lecture_10(1).pdf",
+    "cryptography/symmetric-cryptography/notes/13-hash-functions.md",
     "Pasted image 20261202130758.png",
     "Pasted image 20261202130746.png",
     "Pasted image 20261202130526.png",
@@ -239,8 +241,6 @@
     "Pasted image 20261202125254.png",
     "Pasted image 20261202124758.png",
     "Pasted image 20261202124212.png",
-    "slides/hash_functions_lecture_10(1).pdf",
-    "cryptography/symmetric-cryptography/notes/13-hash-functions.md",
     "slides/authenticated_encryption_lecture_14.pdf",
     "slides/random_oracles_lecture_13.pdf",
     "cryptography/symmetric-cryptography/notes/12-MACS.md",
@@ -276,7 +276,6 @@
     "cryptography/symmetric-cryptography/coursework/plan.md",
     "images/Pasted image 20261106161951.png",
     "images/Pasted image 20261023133313.png",
-    "applied-security/lectures/Pasted image 20261021093217.png",
-    "Pasted image 20261020103942.png"
+    "applied-security/lectures/Pasted image 20261021093217.png"
   ]
 }

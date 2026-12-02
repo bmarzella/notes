@@ -158,7 +158,16 @@ Proof idea:
 ### Separations 
 Can we have collision resistance without preimage resistance?
 
-Let $G$ be a colision-resistant hash with $n$-bit output. Defin a new hash $H$ with $n+1$-bit o
+Let $G$ be a collision-resistant hash with $n$-bit output. Define a new hash $H$ with $n+1$-bit output:
+$$
+H(x) = \begin{cases} 
+0 \parallel x & \text{if } |x| = n \\ 
+1 \parallel G(x) & \text{otherwise} 
+\end{cases}
+$$
+1. Collision resistance holds because $G$ is defined to be collision resist
+
+
 ### Practical Applications & Security Levels
 ```[cite: 2, 3]
 
