@@ -145,8 +145,11 @@ Proof idea:
 4. Since H has essentially infinite domain, its highly likely that $x \neq x'$
 5. Therefore, B wins second-preimage game.
 
-**If we can break secon**
-### Collision Resistance -> Second-Preimage Resistance
+**If we can break second-preimage resistance, we can certainly break the weaker preimage resistance**.
+### Collision Resistance $\implies$ Second-Preimage Resistance
+> **Lemma:** For every adversary A that wins the second-preimage game, we can construct an adversary B that wins the colision game.
+
+1. B runs colision adversary A internally
 
 ### Separations & Counterexamples
 
