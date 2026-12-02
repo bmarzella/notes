@@ -23,11 +23,10 @@ If multiple keys hash to the same location, we can use:
 2. **Open Addressing**: Store each subsequent collision at the next free slot
 The more collisions, the worse the hash table performs.
 ### Cryptographic Hash Functions
-Prioritise security over speed, collision hand
-
-## Topic 2: Types of Hash Functions
-
+Prioritise security over speed, collision handling isn't an option. Goal is to prevent adversary from finding any collisions.
+## Types of Hash Functions
 ### Keyed Hash Functions
+
 
 ### Unkeyed Hash Functions
 
