@@ -65,37 +65,6 @@
           }
         ],
         "currentTab": 3
-      },
-      {
-        "id": "e5432bbf28e233ec",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "64be60794d47c789",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "cryptography/symmetric-cryptography/random_oracles_lecture_13.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "random_oracles_lecture_13"
-            }
-          },
-          {
-            "id": "3aff5069b9f3cf3b",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "cryptography/symmetric-cryptography/authenticated_encryption_lecture_14.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "authenticated_encryption_lecture_14"
-            }
-          }
-        ],
-        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -285,14 +254,17 @@
       "slide-note:Slide Note Block Generator": false
     }
   },
-  "active": "74ac43899516ad95",
+  "active": "eaf23f3a502c1941",
   "lastOpenFiles": [
+    "slides/random_oracles_lecture_13.pdf",
+    "slides/authenticated_encryption_lecture_14.pdf",
+    "cryptography/symmetric-cryptography/notes/13-hash-functions.md",
+    "cryptography/symmetric-cryptography/notes/12-MACS.md",
     "cryptography/symmetric-cryptography/notes/11-message-authentication-codes.md",
     "cryptography/symmetric-cryptography/notes/10-psuedorandom-functions.md",
     "cryptography/symmetric-cryptography/notes/x-hash-attack.md",
     "cryptography/symmetric-cryptography/notes/14-authenticated-encryption.md",
     "cryptography/symmetric-cryptography/notes/13-random-oracle.md",
-    "cryptography/symmetric-cryptography/notes/12-MACS.md",
     "cryptography/symmetric-cryptography/to-do.md",
     "cryptography/symmetric-cryptography/notes/8-attacking-block-ciphers.md",
     "cryptography/symmetric-cryptography/notes/sketch.md",
@@ -306,8 +278,6 @@
     "cryptography/symmetric-cryptography/notes/4. semantic-security.md",
     "cryptography/symmetric-cryptography/notes/1. intro-to-crypto.md",
     "cryptography/symmetric-cryptography/notes/5. psuedorandom-generators-and-stream-ciphers.md",
-    "cryptography/symmetric-cryptography/authenticated_encryption_lecture_14.pdf",
-    "cryptography/symmetric-cryptography/random_oracles_lecture_13.pdf",
     "applied-security/notes/7-fault-injection.md",
     "applied-security/notes/5-side-channels-1.md",
     "applied-security/lectures/week17-side-channels-1.pdf",
@@ -320,9 +290,7 @@
     "digital-humanities/computational-modeling-in-humanities/notes/4.something.md",
     "digital-humanities/computational-modeling-in-humanities/notes/0-admin.md",
     "cryptography/symmetric-cryptography/coursework/plan.md",
-    "applied-security/labs/timing-attacks.md",
     "cryptography/symmetric-cryptography/coursework/2026-2027summative.pdf",
-    "applied-security/labs/fuzzing.md",
     "images/Pasted image 20261106161951.png",
     "images/Pasted image 20261023133313.png",
     "applied-security/lectures/Pasted image 20261021093217.png",
