@@ -155,8 +155,10 @@ Proof idea:
 4. B can then output $(x, x')$ as a collision
 
 **Any second-preimage attack immediately gives a collision attack**, assuming second-preimage resistance for every value in range.
-### Separations & Counterexamples
+### Separations 
+Can we have collision resistance without preimage resistance?
 
+Let $G$ be a colision-resistant hash with $n$-bit output. Defin a new hash $H$ with $n+1$-bit o
 ### Practical Applications & Security Levels
 ```[cite: 2, 3]
 
