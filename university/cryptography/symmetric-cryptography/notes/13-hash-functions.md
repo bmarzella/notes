@@ -60,7 +60,13 @@ Compression function:
 - **Most practical functions are variable-length**
 
 ### Fixed-Variable Relationship
-- Variable-length functions are built 
+- Variable-length functions are built from compression functions
+- Using techniques such as Merkle-Damgard
+- Padding schemes ensure proper block alignment
+
+Only consider functions where domain > range:
+- Ensures compression can actually occur
+- Makes collisions inevitable
 ## Topic 3: Security Notions
 
 ### Preimage Resistance (One-Way Property)
