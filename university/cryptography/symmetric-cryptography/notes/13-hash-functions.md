@@ -173,10 +173,9 @@ $$
 
 This doesn't break any lemma because the probability that the challenge $y$ for the preimage security game starts with 0 is negligible.
 
-This game highlights the difference between the worse and average case, we can invent some algorithm that breaks our g
+This highlights the difference between the worse and average case, we can invent some algorithm that breaks our games like above, but the games hold for actually practical algorithms.
 
-
-
+### Why Focus on Collision Reesist
 
 ### Practical Applications & Security Levels
 ```[cite: 2, 3]
