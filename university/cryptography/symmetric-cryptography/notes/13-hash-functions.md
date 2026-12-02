@@ -78,7 +78,9 @@ Given one input $x$, it should be hard to find $x'$ such that $H_{k}(x) = H_{k}(
 ![[Pasted image 20261202124758.png]]
 
 1. Generate random key $k$
-2. Pick input of arbitrary size 
+2. Pick input of arbitrary size $x$
+3. Pass $x$ to adversary
+4. It should take $O(2^n)$ operations for adversary to find $x'$ such that 
 ### Preimage Resistance (One-Way Property)
 Given a hash value, $y$, it should be hard to find any input $x$ such that $H(x) = y$
 ##### Preimage Resistance Game:
