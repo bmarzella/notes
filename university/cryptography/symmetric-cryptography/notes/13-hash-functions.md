@@ -124,7 +124,7 @@ How many people needed for a 50% chance of a shard birthday. With 365 birthdays,
 
 We can generalise this to hash functions:
 - $2^n$ possible hash outputs
-- Need $\approx 2^{\frac{n}{2}}$ 
+- Need $\approx 2^{\frac{n}{2}}$ samples ($x_{i}, H(x_{i})$ pairs) for a 50% collision probability
 ### Output Size & Security Parameter Requirements
 
 
