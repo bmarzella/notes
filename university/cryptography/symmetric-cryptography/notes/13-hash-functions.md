@@ -58,7 +58,6 @@ Compression function:
 - Output: fixed length $n$ 
 - For example: $H: \{0,1\}^{*} \rightarrow \{0,1\}^{256}$
 - **Most practical functions are variable-length**
-
 ### Fixed-Variable Relationship
 - Variable-length functions are built from compression functions
 - Using techniques such as Merkle-Damgard
@@ -68,11 +67,14 @@ Only consider functions where domain > range:
 - Ensures compression can actually occur
 - Makes collisions inevitable
 ## Security Notions
+### Collision Resistance
+Hard to find any two inputs with the sam
+### Second-Preimage Resistance (Targeted Collision Resistance)
 ### Preimage Resistance (One-Way Property)
 
-### Second-Preimage Resistance (Targeted Collision Resistance)
 
-### Collision Resistance
+
+
 
 
 ## Topic 4: Attack Complexity & The Birthday Paradox
