@@ -154,8 +154,7 @@ Proof idea:
 3. A returns x' such that $H(x') = H(x)$ and $x \neq x'$
 4. B can then output $(x, x')$ as a collision
 
-**Any second-preimage attack immediately gives a collision attack**, assuming second
-
+**Any second-preimage attack immediately gives a collision attack**, assuming second-preimage resistance for every value in range.
 ### Separations & Counterexamples
 
 ### Practical Applications & Security Levels
