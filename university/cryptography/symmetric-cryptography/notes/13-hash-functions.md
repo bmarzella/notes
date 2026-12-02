@@ -26,7 +26,9 @@ The more collisions, the worse the hash table performs.
 Prioritise security over speed, collision handling isn't an option. Goal is to prevent adversary from finding any collisions.
 ## Types of Hash Functions
 ### Keyed Hash Functions
+Polynomial time algorithm that takes a key and input string and gives an output hash.
 
+- 
 ### Unkeyed Hash Functions
 
 ### Fixed-Length (Compression Functions) vs. Variable-Length
