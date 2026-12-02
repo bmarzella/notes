@@ -131,12 +131,12 @@ We can generalise this to hash functions:
 ### Output Size & Security Parameter Requirements
 
 ![[Pasted image 20261202130746.png]]
+![[Pasted image 20261202130758.png]]
 
+## Relationships Between Security Notions
 
-## Topic 5: Relationships Between Security Notions & Applications
-
-### Second-Preimage Resistance -> Preimage Resistance
-
+### Second-Preimage Resistance $\implies$ Preimage Resistance
+>**Lemma:** For every adversary A 
 ### Collision Resistance -> Second-Preimage Resistance
 
 ### Separations & Counterexamples
