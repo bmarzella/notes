@@ -36,7 +36,8 @@ Polynomial time algorithm that takes a key and input string and gives an output 
 	- Attacker can't spend years building up, say, a rainbow table, until they know the key.
 	- Also forces them to rebuild every time a new *k* is selected
 - Can use the same function with different keys rather that having to use an entirely new function
-- Makes theoretical analysis (securi)
+- Makes theoretical analysis (security proof through games) simpler
+	- For un-hashed, theoretically the adversary could just hardcode a collision
 ### Unkeyed Hash Functions
 
 ### Fixed-Length (Compression Functions) vs. Variable-Length
