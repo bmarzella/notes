@@ -1,3 +1,58 @@
 ![[hash_functions_lecture_10(1).pdf]]
-# Hash Function Fundamentals
-## What are Hash Functions
+# Hash Functions
+
+## Hash Function Basics & Definitions
+
+### Definition
+
+
+### Domain vs. Range
+
+### Pigeonhole Principle & Compression
+
+### Functions vs. Permutations
+
+### Hash Tables vs. Cryptographic Hash Functions
+
+
+## Topic 2: Types of Hash Functions
+
+### Keyed Hash Functions
+
+### Unkeyed Hash Functions
+
+### Fixed-Length (Compression Functions) vs. Variable-Length
+
+
+## Topic 3: Security Notions
+
+### Preimage Resistance (One-Way Property)
+
+### Second-Preimage Resistance (Targeted Collision Resistance)
+
+### Collision Resistance
+
+
+## Topic 4: Attack Complexity & The Birthday Paradox
+
+### Preimage / Second-Preimage Brute-Force Complexity
+
+### Collision Attack Complexity
+
+### The Birthday Paradox Explanation
+
+### Output Size & Security Parameter Requirements
+
+
+## Topic 5: Relationships Between Security Notions & Applications
+
+### Second-Preimage Resistance -> Preimage Resistance
+
+### Collision Resistance -> Second-Preimage Resistance
+
+### Separations & Counterexamples
+
+### Practical Applications & Security Levels
+```[cite: 2, 3]
+
+Whenever you're ready, lay out your understanding of **Topic 1: Hash Function Basics & Definitions**, and we will go through it step-by-step.
