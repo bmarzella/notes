@@ -21,9 +21,9 @@ Hashes can be thought of like fingerprints for data, a short, unique (seemingly)
 If multiple keys hash to the same location, we can use:
 1. **Chaining:** Store them all at that same location
 2. **Open Addressing**: Store each subsequent collision at the next free slot
-
+The more collisions, the worse the hash table performs.
 ### Cryptographic Hash Functions
-
+Prioritise security over speed, collision hand
 
 ## Topic 2: Types of Hash Functions
 
