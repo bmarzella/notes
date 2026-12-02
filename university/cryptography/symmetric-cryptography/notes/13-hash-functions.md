@@ -94,9 +94,12 @@ Given one input $x$, it should be hard to find $x'$ such that $H_{k}(x) = H_{k}(
 This differs from preimage as the adversary receives a specific input $x$, whereas preimage, adversary is given a hash and must find any $x$.
 ### Collision Resistance
 It is hard to find any two distinct inputs $x$ and $x'$ such that $H(x) = H(x')$.
-
 #### Collision Resistance Game
 
+![[Pasted image 20261202125254.png]]
+
+1. Generate random key $k$
+2. Should take $O\left( 2^{n\frac2} \right)$
 ## Topic 4: Attack Complexity & The Birthday Paradox
 
 ### Preimage / Second-Preimage Brute-Force Complexity
