@@ -175,7 +175,11 @@ This doesn't break any lemma because the probability that the challenge $y$ for 
 
 This highlights the difference between the worse and average case, we can invent some algorithm that breaks our games like above, but the games hold for actually practical algorithms.
 
-### Why Focus on Collision Reesist
+### Why Focus on Collision Resistance?
+
+1. It is the strongest security notion - implies the others under reasonable assumptions
+2. Most demanding requirement, birthday paradox makes it the hardest to achieve
+3. Critical for digital signatures, collision attacks can be usd to fo
 
 ### Practical Applications & Security Levels
 ```[cite: 2, 3]
