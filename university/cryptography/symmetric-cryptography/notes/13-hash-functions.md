@@ -52,8 +52,11 @@ Compression function:
 - Outputs a hash of fixed length $n$
 - where $n' > n$
 - For example, $H: \{0,1\}^{512} \rightarrow \{0,1\}^{256}$
+- This is used as the building block for variable length functions
 ### Variable-Length
-
+- Takes an arbitrary length string
+- Output: fixed length $n$ 
+- For example: 
 
 ## Topic 3: Security Notions
 
