@@ -10,8 +10,11 @@
 Hashes can be thought of like fingerprints for data, a short, unique (seemingly) identifier. 
 ### Functions vs. Permutations
 - Permutations require domain (input space) and range (output space) to be identical in size and are bijective & invertible (one input <-> one output)
-- Hash functions are many-to-one and **deliberately discard information**
-### Hash Tables vs. Cryptographic Hash Functions
+- Hash functions are many-to-one and **deliberately discard information, making "un-hashing" impossible**.
+### Hash Tables
+*Non-cryptographic*
+- 
+### Cryptographic Hash Functions
 
 
 ## Topic 2: Types of Hash Functions
