@@ -192,9 +192,4 @@ It is standard practice to design for collision resistance, as it:
 2. Enables the widest range of use
 3. Simplifies security analysis
 
-*When*
-
-### Practical Applications & Security Levels
-```[cite: 2, 3]
-
-Whenever you're ready, lay out your understanding of **Topic 1: Hash Function Basics & Definitions**, and we will go through it step-by-step.
+>*When in doubt, aim for the strongest security notion*
