@@ -91,9 +91,9 @@ Given one input $x$, it should be hard to find $x'$ such that $H_{k}(x) = H_{k}(
 3. Pass $x$ to adversary
 4. It should take $O(2^n)$ operations for adversary to find $x'$ such that $H_{k}(x) = H_{k}(x')$ and $x \neq x'$
 
-This differs from preimage as the adversary
+This differs from preimage as the adversary receives a specific input $x$, whereas preimage, adversary is given a hash and must find any $x$.
 ### Collision Resistance
-It is hard to find any two inputs with the same output.
+I
 ## Topic 4: Attack Complexity & The Birthday Paradox
 
 ### Preimage / Second-Preimage Brute-Force Complexity
