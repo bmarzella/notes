@@ -67,9 +67,11 @@ Only consider functions where domain > range:
 - Ensures compression can actually occur
 - Makes collisions inevitable
 ## Security Notions
+From strongest to weakest, stronger implying the weaker:
 ### Collision Resistance
-Hard to find any two inputs with the sam
+It is hard to find any two inputs with the same output.
 ### Second-Preimage Resistance (Targeted Collision Resistance)
+Given an input, it is hard to find a different input with the same output.
 ### Preimage Resistance (One-Way Property)
 
 
