@@ -8,7 +8,7 @@
 - More possible inputs that outputs means collisions are inevitable by pigeonhole principle
 - Goal is to make collisions practically impossible to find
 
-Hashes can be thought of like fignerprints for data, a short, unique (seeming) 
+Hashes can be thought of like fingerprints for data, a short, unique (seemingly) identifier. 
 ### Domain vs. Range
 
 ### Pigeonhole Principle & Compression
