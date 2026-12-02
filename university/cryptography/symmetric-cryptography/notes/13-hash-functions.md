@@ -67,14 +67,16 @@ Only consider functions where domain > range:
 - Ensures compression can actually occur
 - Makes collisions inevitable
 ## Security Notions
-*Hard means cannot be done within polynomial time*
+*Hard means cannot be done within polynomial time.*
 From strongest to weakest, stronger implying the weaker:
 ### Collision Resistance
-It is hard to find any two inputs with the same output.
+**It is hard to find any two inputs with the same output.**
 ### Second-Preimage Resistance (Targeted Collision Resistance)
-Given an input, it is hard to find a different input with the same output.
+**Given an input, it is hard to find a different input with the same output.**
 ### Preimage Resistance (One-Way Property)
-Given an output, it is hard to find any input producing it.
+**Given an output, it is hard to find any input producing it.**
+Given a hash value, $y$, i should be hard to find any input $x$ such that $H(x) = y$
+##### Pre-image Game:
 
 
 
