@@ -1,18 +1,13 @@
 ![[hash_functions_lecture_10(1).pdf]]
 # Hash Functions
 
-## Hash Function Basics & Definitions
-
+## Hash Function Basics
 ### Definition
 - A hash function can take any input and produces a fixed-length output. 
 - More possible inputs that outputs means collisions are inevitable by pigeonhole principle
 - Goal is to make collisions practically impossible to find
 
 Hashes can be thought of like fingerprints for data, a short, unique (seemingly) identifier. 
-### Domain vs. Range
-
-### Pigeonhole Principle & Compression
-
 ### Functions vs. Permutations
 
 ### Hash Tables vs. Cryptographic Hash Functions
