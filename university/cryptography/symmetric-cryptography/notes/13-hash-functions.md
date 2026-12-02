@@ -115,8 +115,8 @@ Adversary has freedom to choose both inputs. Must have a larger output size to m
 1. Try random inputs x1, x2 ...
 2. Compute H(x1), H(x2) ...
 3. Stop when H(xi) = H(xj) and xi != xj
-4. 
-
+4. After q queries, probability of success is $\frac{q^2}{2^{n+1}}$
+5. Thus, expect to take $\sqrt \approx 2^{\frac{n}{2}}$ queries
 ### The Birthday Paradox Explanation
 
 ### Output Size & Security Parameter Requirements
