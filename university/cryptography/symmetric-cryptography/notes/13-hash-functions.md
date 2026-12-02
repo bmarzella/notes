@@ -120,7 +120,11 @@ Adversary has freedom to choose both inputs. Must have a larger output size to m
 
 **Collision attacks are exponentially faster than preimage attacks!**
 ### The Birthday Paradox
-How many people needed for a 50% chance of a shard birthday. With 365
+How many people needed for a 50% chance of a shard birthday. With 365 birthdays, the answer is only 23.
+
+We can generalise this to hash functions:
+- $2^n$ possible hash outputs
+- Need $\approx 2^{\frac{n}{2}}$ 
 ### Output Size & Security Parameter Requirements
 
 
