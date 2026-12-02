@@ -56,8 +56,11 @@ Compression function:
 ### Variable-Length
 - Takes an arbitrary length string
 - Output: fixed length $n$ 
-- For example: 
+- For example: $H: \{0,1\}^{*} \rightarrow \{0,1\}^{256}$
+- **Most practical functions are variable-length**
 
+### Fixed-Variable Relationship
+- Variable-length functions are built 
 ## Topic 3: Security Notions
 
 ### Preimage Resistance (One-Way Property)
