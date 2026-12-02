@@ -4,7 +4,8 @@
 ## Hash Function Basics & Definitions
 
 ### Definition
-A hash function can take any input 
+A hash function can take any input and produces a fixed-length output. 
+More possible inputs that outputs means collisions are inevitable by pigeonhole principle
 
 ### Domain vs. Range
 
