@@ -67,8 +67,7 @@ Compression function:
 Only consider functions where domain > range:
 - Ensures compression can actually occur
 - Makes collisions inevitable
-## Topic 3: Security Notions
-
+## Security Notions
 ### Preimage Resistance (One-Way Property)
 
 ### Second-Preimage Resistance (Targeted Collision Resistance)
