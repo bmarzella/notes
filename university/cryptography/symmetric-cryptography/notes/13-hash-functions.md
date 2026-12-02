@@ -70,14 +70,18 @@ Only consider functions where domain > range:
 *Hard means cannot be done within polynomial time.*
 From strongest to weakest, stronger implying the weaker:
 ### Collision Resistance
-**It is hard to find any two inputs with the same output.**
+It is hard to find any two inputs with the same output.
 ### Second-Preimage Resistance (Targeted Collision Resistance)
 Given one input $x$, it should be hard to find $x'$ such that $H_{k}(x) = H_{k}(x')$
+##### Second-Preimage Resistance Game:
 
+![[Pasted image 20261202124758.png]]
 
+1. Generate random key $k$
+2. Pick input of arbitrary size 
 ### Preimage Resistance (One-Way Property)
 Given a hash value, $y$, it should be hard to find any input $x$ such that $H(x) = y$
-##### Pre-image Resistance Game:
+##### Preimage Resistance Game:
 
 ![[Pasted image 20261202124212.png]]
 
