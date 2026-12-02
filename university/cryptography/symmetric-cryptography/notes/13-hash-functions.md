@@ -151,7 +151,10 @@ Proof idea:
 
 1. B runs collision adversary A internally
 2. When A needs challenge x for its game, B chooses a random x from domain and hands it over
-3. A returns x' such that $H(x') = H(x) $
+3. A returns x' such that $H(x') = H(x)$ and $x \neq x'$
+4. B can then output $(x, x')$ as a collision
+
+**Any second-preimage attack immediately gives a collision attack**, assuming second
 
 ### Separations & Counterexamples
 
