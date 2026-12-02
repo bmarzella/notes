@@ -41,20 +41,6 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "cryptography/symmetric-cryptography/notes/15ish-hash-attack.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "15ish-hash-attack"
-            }
-          },
-          {
-            "id": "3aff5069b9f3cf3b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
                 "file": "authenticated-encryption.md",
                 "mode": "source",
                 "source": false
@@ -64,7 +50,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       },
       {
         "id": "e5432bbf28e233ec",
@@ -81,8 +67,21 @@
               "icon": "lucide-file-text",
               "title": "random_oracles_lecture_13"
             }
+          },
+          {
+            "id": "3aff5069b9f3cf3b",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "cryptography/symmetric-cryptography/authenticated_encryption_lecture_14.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "authenticated_encryption_lecture_14"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -272,11 +271,12 @@
       "slide-note:Slide Note Block Generator": false
     }
   },
-  "active": "3aff5069b9f3cf3b",
+  "active": "58024db74d2c9940",
   "lastOpenFiles": [
-    "cryptography/symmetric-cryptography/random_oracles_lecture_13.pdf",
-    "authenticated-encryption.md",
     "cryptography/symmetric-cryptography/notes/15ish-hash-attack.md",
+    "cryptography/symmetric-cryptography/authenticated_encryption_lecture_14.pdf",
+    "authenticated-encryption.md",
+    "cryptography/symmetric-cryptography/random_oracles_lecture_13.pdf",
     "cryptography/symmetric-cryptography/notes/14-MACS.md",
     "cryptography/symmetric-cryptography/notes/13-random-oracle.md",
     "cryptography/symmetric-cryptography/notes/11-message-authentication-codes.md",
@@ -303,7 +303,6 @@
     "cryptography/symmetric-cryptography/coursework",
     "applied-security/labs/memory-exploitation.md",
     "applied-security/labs/forensics.md",
-    "slides/message_authentication_lecture_9.pdf",
     "images/Pasted image 20261106161951.png",
     "cryptography/symmetric-cryptography/notes/10-psuedorandom-functions.md",
     "applied-security/notes/3-digital-forensics.md",
