@@ -33,9 +33,10 @@ Polynomial time algorithm that takes a key and input string and gives an output 
 - In this way, they are different from MACs where key secrecy is essential
 ##### Why use keys?
 - Prevents pre-computing attacks
-	- Attac
+	- Attacker can't spend years building up, say, a rainbow table, until they know the key.
+	- Also forces them to rebuild every time a new *k* is selected
 - Can use the same function with different keys rather that having to use an entirely new function
-- Theoretical analsis often easie with keys (no idea)
+- Makes theoretical analysis (securi)
 ### Unkeyed Hash Functions
 
 ### Fixed-Length (Compression Functions) vs. Variable-Length
