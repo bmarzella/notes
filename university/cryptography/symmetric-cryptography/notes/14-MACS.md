@@ -22,3 +22,8 @@ Merkle Damgard splits the input into blocks, final one being an "extension" bloc
 
 ## Append the Key
 Processing m || k means that the output block doesn't include the key?
+
+
+## HMAC Construction
+1. First hash key and message
+2. 
