@@ -74,12 +74,15 @@ From strongest to weakest, stronger implying the weaker:
 ### Second-Preimage Resistance (Targeted Collision Resistance)
 **Given an input, it is hard to find a different input with the same output.**
 ### Preimage Resistance (One-Way Property)
-**Given an output, it is hard to find any input producing it.**
-Given a hash value, $y$, i should be hard to find any input $x$ such that $H(x) = y$
-##### Pre-image Game:
+**Given a hash value, $y$, i should be hard to find any input $x$ such that $H(x) = y$**
+##### Pre-image Resistance Game:
 
+![[Pasted image 20261202124212.png]]
 
-
+1. Generate a random key
+2. Pick an input of arbitrary size
+3. Find hash of input
+4. 
 
 
 ## Topic 4: Attack Complexity & The Birthday Paradox
