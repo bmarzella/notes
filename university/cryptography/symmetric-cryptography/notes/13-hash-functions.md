@@ -28,7 +28,12 @@ Prioritise security over speed, collision handling isn't an option. Goal is to p
 ### Keyed Hash Functions
 Polynomial time algorithm that takes a key and input string and gives an output hash.
 - Deterministic for a fixed key *k* 
-- Key is generally pu
+- Key is generally public
+- Thus, security must hold even when the key is known
+- In this way, they are different from MACs where key secrecy is essential
+
+##### Why use keys?
+
 ### Unkeyed Hash Functions
 
 ### Fixed-Length (Compression Functions) vs. Variable-Length
