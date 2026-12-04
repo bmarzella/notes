@@ -25,3 +25,4 @@ Old RIP of function calling copyUserName
 
 Assume you wanted to make the program directly execute loggedOn() (which is at address ‘LOGMEIN!’ = 0x4C4F474D45494E21) bypassing the password check. Ignore endianness (bytes are stored in the order written) and assume this system accepts all 64-bit addresses, including non-canonical ones. What ASCII input would you give the program?
 
+- Buffer is 16 bytes, so 
