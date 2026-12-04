@@ -83,3 +83,17 @@ Add uses more than double
 Looks like low, high, low, high..., so DADADADDDA
 
 ## Fault Injection & Memory Safety
+
+```c
+void sign_value(char *value, unsigned short size) { 
+1 char *local = malloc(1024); 
+2 if(size > 1042) { free(local); return; } 
+3 memcpy(local, value, size); 
+4 // call CRT-RSA signature function, signature stored in-place 
+5 // in local. key is already internally loaded. 
+6 rsa_crt_sign(local); 
+7 // output signature via serial port 
+8 send(local); 
+9 free(local); 
+}
+```
