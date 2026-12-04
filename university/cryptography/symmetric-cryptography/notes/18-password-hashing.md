@@ -21,4 +21,8 @@ Add a random string to each password.
 - Everyone gets a fresh, random salt.
 - Hash password with salt, and store them alongside eachother.
 
-Now, preprocessing attacks must cover every possible salt x every possible password. No longer feasible.
+Now, preprocessing attacks must cover every possible salt x every possible password. Now barely (if at all) feasible to compute a dictionary. Need to see the salts alongside the hashes.
+$$
+Adv
+$$
+
