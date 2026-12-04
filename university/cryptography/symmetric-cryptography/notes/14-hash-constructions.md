@@ -50,4 +50,4 @@ Input: Message $x$ of length $L \geq 2^l$
 2. Parse padded string as blocks $x_{1}, x_{2},\dots,x_{b}$, each $n'$ bits wide
 3. Initialise the initialisation vector: $z_{0} \leftarrow IV$
 4. For $i=1$ to $b: z_{i}\leftarrow G(z_{i-1} || x_{i})$
-	- For each block, 
+	- For each block, compress the concatenation of the result of the previous block compression and this 
