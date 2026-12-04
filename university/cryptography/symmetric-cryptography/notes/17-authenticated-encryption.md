@@ -56,4 +56,10 @@ This attack killed SSL 3.0!
 ## Encrypt-then-Authenticate
 Encrypt ciphertext, compute tag on ciphertext. Send both (tag is plaintext). Tag will reveal info about ciphertext, but that's fine.
 
-1. Tag verification happens before decryption, 
+1. Tag verification happens before decryption
+
+# Secure Communication Sessions
+Two parties want to communicated secretly and authenticatedely.
+
+1. Alice and Bob keep a counter of the number of messages A to B and B to A.
+2. 
