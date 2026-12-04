@@ -15,3 +15,9 @@ So, we want to **transform fixed-length into variable-length**
 	- Clear compression ration
 	- Easier to prove security bounds
 2. Better building blocks
+	- Can use block-ciphers directly
+	- Well-studied cryptographic primitives
+	- Easier to optimise for specific sizes
+3. Cleaner mathematically
+	- No padding complications
+	- 
