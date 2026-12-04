@@ -13,3 +13,6 @@ Previously
 - If the adversary's message decrypts successfully with a valid tag from a plaintext that they didn't query, then they win.
 
 A scheme is Authenticated Encryption secure if it wins the game above and 
+
+# Generic Constructions
+Assuming we have secure MACs and secure encryption schemes, how do we combine them securely
