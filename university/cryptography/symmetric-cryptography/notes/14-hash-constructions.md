@@ -55,3 +55,5 @@ Input: Message $x$ of length $L \geq 2^l$
 
 **Terminology:**
 - Message blocks: $x_{1}, x_{2},\dots,x_{b}$, input blocks after padding
+- Chaining variables: $z_{0}, \dots,z_{b}$, intermediate hash values
+- Padding block: Additional bits added to reach multiple of $n'$
