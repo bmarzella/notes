@@ -47,4 +47,5 @@ Vulnerable to padding oracle vulnerabilities, though technical depth is out of s
 asd
 1. Adversary gets valid ciphertext, broken up into blocks. Last block is padding.
 2. Take ciphertext, replace last block with $C_{1}$, attempt to decrypt second-to-last block?
-3. 
+3. That gives us some expression $v$ = (look at slide)
+4. Ciphertext correctly decrypts if the last byte of our result is equal to 15, so we can try decryptions until we find a valid $v$ 
