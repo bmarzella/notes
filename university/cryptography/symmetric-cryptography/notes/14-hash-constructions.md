@@ -48,4 +48,6 @@ Input: Message $x$ of length $L \geq 2^l$
 
 1. Pad $x$ using a secure padding scheme to a multiple of $n'$ bits
 2. Parse padded string as blocks $x_{1}, x_{2},\dots,x_{b}$, each $n'$ bits wide
-3. Initialise the i
+3. Initialise the initialisation vector: $z_{0} \leftarrow IV$
+4. For $i=1$ to $b: z_{i}\leftarrow G(z_{i-1} || x_{i})$
+	- For each block, 
