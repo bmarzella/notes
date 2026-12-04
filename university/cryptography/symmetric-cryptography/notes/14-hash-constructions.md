@@ -3,4 +3,9 @@
 # Domain Extension Problem
 Hash functions must handle arbitrary-length inputs and produce a fixed-size output, regardless of input size. 
 It is much easier to build fixed-length hash functions
-So, we want to **transform fixed-length into variable-**
+So, we want to **transform fixed-length into variable-length**
+1. Take a compression function $G$ (which is secure for fixed inputs)
+	- Compressing by 1 bit is as hard as compressing by many bits
+2. Use it to build a hash function $H$ (which will be secure for arbitrary inputs)
+
+## Why Fixed-Length is
