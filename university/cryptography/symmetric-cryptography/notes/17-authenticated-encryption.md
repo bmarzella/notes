@@ -29,5 +29,12 @@ Three approaches:
 - Receiver decrypts the ciphertext, if the message is valid, then verify the tag.
 
 Issues:
-MAC may leak information:
+1. MAC may leak information:
+	- 
+2. Deterministic MAC breaks CPA security:
+	- 
 
+So, problematic.
+
+## Authenticate-then-Encrypt
+Sender computes the tag, then 
