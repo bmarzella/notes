@@ -30,4 +30,4 @@ But in the real world, we need variable-length capability.
 
 **Parameters:**
 - $l \geq n'$: Length encoding parameter
-- $IV \geq {0,1}^n$: 
+- $IV \geq {0,1}^n$: Initialisation Vector
