@@ -8,4 +8,10 @@ So, we want to **transform fixed-length into variable-length**
 	- Compressing by 1 bit is as hard as compressing by many bits
 2. Use it to build a hash function $H$ (which will be secure for arbitrary inputs)
 
-## Why Fixed-Length is
+## Why Fixed-Length is Easier
+
+1. Simpler security analysis
+	- Fixed I/O sizes
+	- Clear compression ration
+	- Easier to prove security bounds
+2. Better building blocks
