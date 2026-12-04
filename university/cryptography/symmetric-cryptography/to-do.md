@@ -3,7 +3,7 @@
 3. prf swiching lemma
 4. prg construction from prfs
 5. ruby rackoff construction
-6. hashes as a whole
+6. hash constructions 1 and 2
 7. HMACs
 8. random oracles
 9. Key Derivation Functions
