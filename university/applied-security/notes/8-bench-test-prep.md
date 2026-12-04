@@ -98,6 +98,9 @@ void sign_value(char *value, unsigned short size) {
 }
 ```
 
-if(size > 1042), malloc(**1024**)
+if(size > 10**42**), malloc(10**24**)
+so 3
+Double free? -> 9, idk he didnt say
 
-Double free? -> 9
+
+
