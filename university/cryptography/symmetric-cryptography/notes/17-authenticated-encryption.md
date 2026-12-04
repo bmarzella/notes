@@ -39,3 +39,7 @@ So, problematic.
 ## Authenticate-then-Encrypt
 Sender computes the tag, then encrypts alongside the plaintext and sends the result. Receiver computes the plaintext, then verifies from the tag.
 
+Vulnerable to padding oracle vulnerabilities, though technical depth is out of scope.
+
+1. We are sending a ciphertext. If we try and decrypt it, it'll only be valid if the padding blocks used in (something) is valid?
+2. POODLE lets us try a bunch of de
