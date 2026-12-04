@@ -37,4 +37,5 @@ But in the real world, we need variable-length capability.
 1. Pad input to a multiple of $n'$ bits
 2. Split that into blocks of $n'$ bits
 3. Process blocks sequentially using $G$
-4. Chain ouputs
+4. Chain the outputs. Compress block, use next bl
+5. 
