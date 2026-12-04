@@ -63,4 +63,6 @@ Two parties want to communicated secretly and authenticatedely.
 
 1. Alice and Bob keep a counter of the number of messages A -> B and B -> A. This info is used for the tag.(?)
 	- Prevents replay and re-ordering attacks.
-2. Sender takes corres
+2. Sender takes corresponding counter
+3. Encrypts and tags, includin the counter
+4. Send and i
