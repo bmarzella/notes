@@ -15,5 +15,5 @@ Attacker can precompute a hash table before a server breach, take the brunt of t
 1. Dictionary of likely passwords
 2. Attacker has S space and can make T queries
 3. Probability of finding preimage: (slide)
-
-# Salts
+# Salt
+Add a random string 
