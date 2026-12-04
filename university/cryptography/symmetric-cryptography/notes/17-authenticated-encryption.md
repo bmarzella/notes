@@ -65,4 +65,5 @@ Two parties want to communicated secretly and authenticatedely.
 	- Prevents replay and re-ordering attacks.
 2. Sender takes corresponding counter
 3. Encrypts and tags, includin the counter
-4. Send and i
+4. Send and increment.
+
