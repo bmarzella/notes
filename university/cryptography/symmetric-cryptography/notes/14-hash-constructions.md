@@ -43,7 +43,6 @@ But in the real world, we need variable-length capability.
 **Sequential chaining maintains security**
 
 ## Algorithm
-
 Input: Message $x$ of length $L \geq 2^l$
 
 1. Pad $x$ using a secure padding scheme to a multiple of $n'$ bits
@@ -58,5 +57,12 @@ Input: Message $x$ of length $L \geq 2^l$
 - Chaining variables: $z_{0}, \dots,z_{b}$, intermediate hash values
 - Padding block: Additional bits added to reach multiple of $n'$
 
-**Any collision in $H$ implies a collision in $G$** -> If an attacker manages to break $H$ by finding a collision, then we can immediately break $G$. Therefore, if we can prove $G$ is secure (which is,) 
+**Any collision in $H$ implies a collision in $G$** -> If an attacker manages to break $H$ by finding a collision, then we can immediately break $G$. Therefore, if we can prove $G$ is secure (which we established is simpler to do), then we imply that $H$ is collision-resistant.
+
+## Diagram
+
+![[Pasted image 20261204145751.png]]
+
+Each compression 
+
 
