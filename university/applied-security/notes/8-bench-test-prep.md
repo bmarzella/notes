@@ -27,4 +27,4 @@ Assume you wanted to make the program directly execute loggedOn() (which is at a
 
 - Buffer is 16 bytes, so need to fill that out first of al
 - Need to fill out the RBP too, 
-- So 
+- So, `AAAAAAAABBBBBBBB` -> buffer bytes, `DONTCARE` -> RBP bytes, `LOGMEIN!` -> RIP
