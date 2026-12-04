@@ -30,8 +30,10 @@ But in the real world, we need variable-length capability.
 
 **Parameters:**
 - $l \geq n'$: Length encoding parameter
-	- Will explain later
+	- Bits reserved for final block or padding 
 - $IV \geq {0,1}^n$: Initialisation Vector
 
 **Approach**:
-1. Pad input 
+1. Pad input to a multiple of $n'$ bits
+2. Split that into blocks of $n'$ bits
+3. Process 
