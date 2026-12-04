@@ -40,4 +40,8 @@ But in the real world, we need variable-length capability.
 4. Chain the outputs. Compress block, use prev compressed result + this block and compress again. repeat until we've done this for every block
 5. Return final output
 
-****
+**Sequential chaining maintains security**
+
+## Algorithm
+
+Input: Message $x$ of length L \geq 2^l$
