@@ -60,10 +60,10 @@ ii) RIPA allows for compelling of passkeys
 
 ### Question 2
 (i) Check the manufacturer’s website for firmware updates to extract the key from. 
--> If we can find the key externally , there's no risk of altering the evidence
+-> If we can find the key externally , there's no risk of altering the evidence YES
 
 (ii) Buy a second, identical camera. Monitor its network traffic to check whether it downloads firmware updates over HTTP/FTP, from which the key can be extracted. 
--> Again, externally, wouldn't alter evidence
+-> Again, externally, wouldn't alter evidence YES
 
 (iii) Take the camera from the crime scene apart and extract its firmware e.g. through UART, JTAG, or by reading a flash memory chip. Then search for the AES key in the binary.
 -> If you do this carefully? Should be done last if at all. NO
@@ -73,3 +73,5 @@ ii) RIPA allows for compelling of passkeys
 
 (v) Start a GPU-backed search over all possible 128-bit keys to decrypt the videos.
 -> Bad idea, takes awhile, might have rate limiting? NO $2^{127}$ expected keys 
+
+## Side Channel
