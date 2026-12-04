@@ -61,5 +61,6 @@ Encrypt ciphertext, compute tag on ciphertext. Send both (tag is plaintext). Tag
 # Secure Communication Sessions
 Two parties want to communicated secretly and authenticatedely.
 
-1. Alice and Bob keep a counter of the number of messages A to B and B to A.
+1. Alice and Bob keep a counter of the number of messages A -> B and B -> A. This info is used for the tag.(?)
+	- Prevents replay and re-ordering attacks.
 2. 
