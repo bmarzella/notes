@@ -15,4 +15,11 @@ Previously
 A scheme is Authenticated Encryption secure if it wins the game above and 
 
 # Generic Constructions
-Assuming we have secure MACs and secure encryption schemes, how do we combine them securely
+Assuming we have secure MACs and secure encryption schemes, how do we combine them securely (because it is possible to do so insecurely)
+
+Three approaches:
+1. Encrypt-and-authenticate
+	- Do both separately in parallel
+- Authenticate-then-encrypt
+- Encrypt-the-authenticate
+## Encrypt and Authent
