@@ -75,3 +75,9 @@ ii) RIPA allows for compelling of passkeys
 -> Bad idea, takes awhile, might have rate limiting? NO $2^{127}$ expected keys 
 
 ## Side Channel
+
+![[Pasted image 20261204134324.png]]
+
+Add uses more than double
+
+Looks like DADADA
