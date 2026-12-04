@@ -3,3 +3,6 @@
 Want to verify passwords without storing them. So, store a hash and compare when logging in. Prove you know your password without actually handing it over.
 
 # Naive Approach
+
+Store user IDs and hashed passwords. The issue is that passwords are not random! 10% of users choose a password from the top 25.
+
