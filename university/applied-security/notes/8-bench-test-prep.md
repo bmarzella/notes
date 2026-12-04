@@ -33,10 +33,14 @@ Assume you wanted to make the program directly execute loggedOn() (which is at a
 ### Notes
 1. Might as to write it in
 ## Forensics
-***You are called to a crime scene to carry out a forensics investigation in the UK. Assume that you find a fully-patched Windows 11 laptop fully powered down. Bitlocker full-disk encryption is configured to use a passphrase to unlock the device. Can you (i) (assuming the passphrase is sufficiently complex) use the “undelete” function to recover the passphrase and (ii) is there a legal way to gain access?***
 
 (i) No, the passphrase is never stored to disk and further, undeleting would require the derived decryption key to access the filesystem in the first place. 
 (ii) Yes, RIPA 2000 (Part III, s.49) can compel the suspect to reveal it.
 
 i) Undeleting requires the raw file-system, in this case we wouldn't have it
-ii) RIPA allows for compelling of 
+ii) RIPA allows for compelling of passkeys
+
+## IoT & Forensics
+
+(i) You can easily obtain a legal order for the video footage from the cloud provider. 
+(ii) The SD card must be imaged through a write blocker to avoid modifications. (iii) Even if video files on the SD card have been deleted, it might be possible to recover them from stale filesystem blocks. (iv) If the SD card is corrupted, you can likely recover the video from network logs retained by the camera owner’s internet service provider. (v) Before imaging the SD card, it is good practice to dump the camera’s firmware physically, e.g. via JTAG, UART shell, or by reading the flash chip directly.
