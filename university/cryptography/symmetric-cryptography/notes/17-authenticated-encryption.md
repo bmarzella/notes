@@ -50,3 +50,7 @@ asd
 3. That gives us some expression $v$ = (look at slide)
 4. Ciphertext correctly decrypts if the last byte of our result is equal to 15, so we can try decryptions with different $IV$s until we find a valid $v$.
 5. This gives us one byte of $m_0$
+
+This attack killed SSL 3.0!
+
+## Encrypt-then-Authentic
