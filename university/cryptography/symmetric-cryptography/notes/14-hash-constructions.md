@@ -20,4 +20,9 @@ So, we want to **transform fixed-length into variable-length**
 	- Easier to optimise for specific sizes
 3. Cleaner mathematically
 	- No padding complications
-	- 
+	- Direct security reductions
+	- Clearer performance characteristics
+
+But in the real world, we need variable-length capability.
+# Merkle-Damgård Transform
+**Input**: Compression 
