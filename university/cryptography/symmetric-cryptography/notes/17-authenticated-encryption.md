@@ -20,6 +20,8 @@ Assuming we have secure MACs and secure encryption schemes, how do we combine th
 Three approaches:
 1. Encrypt-and-authenticate
 	- Do both separately in parallel
-- Authenticate-then-encrypt
-- Encrypt-the-authenticate
-## Encrypt and Authent
+2. Authenticate-then-encrypt
+3. Encrypt-the-authenticate
+## Encrypt and Authenticate
+Sender computes the ciphertext and tag, sends both.
+Receiver decrypts the ciphertext, if the message 

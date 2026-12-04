@@ -245,15 +245,14 @@
       "slide-note:Slide Note Block Generator": false
     }
   },
-  "active": "07f5f45d99cdce91",
+  "active": "512c0e3d7672ac88",
   "lastOpenFiles": [
-    "slides/authenticated_encryption_lecture_14.pdf",
     "cryptography/symmetric-cryptography/notes/17-authenticated-encryption.md",
+    "slides/authenticated_encryption_lecture_14.pdf",
     "cryptography/symmetric-cryptography/notes/14-hash-constructions.md",
     "images/Pasted image 20261204145751.png",
     "slides/hash_constructions_i_lecture_11.pdf",
     "cryptography/symmetric-cryptography/notes/13-hash-functions.md",
-    "cryptography/symmetric-cryptography/notes/17-authenticated-encryption.md",
     "slides/week20-bench-test-prep.pdf",
     "applied-security/notes/8-bench-test-prep.md",
     "images/Pasted image 20261204134324.png",
