@@ -10,4 +10,10 @@ Store user IDs and hashed passwords. The issue is that passwords are not random!
 If they get their hands on the table, they could do an offline attack and find the password without burning through limited login attempts.
 
 # Preprocessing Attacks
-Attacker can precompute a has
+Attacker can precompute a hash table before a server breach, take the brunt of the space/time complexity before the "change your password asap" time limit!
+
+1. Dictionary of likely passwords
+2. Attacker has S space and can make T queries
+3. Probability of finding preimage: (slide)
+
+# Salts
