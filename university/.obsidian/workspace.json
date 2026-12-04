@@ -34,27 +34,23 @@
               "icon": "lucide-file",
               "title": "17-authenticated-encryption"
             }
-          }
-        ],
-        "currentTab": 1
-      },
-      {
-        "id": "9f9b95ea76871ca1",
-        "type": "tabs",
-        "children": [
+          },
           {
-            "id": "512c0e3d7672ac88",
+            "id": "f83ce1c40ad46961",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "slides/authenticated_encryption_lecture_14.pdf"
+                "file": "cryptography/symmetric-cryptography/notes/18-password-hashing.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "authenticated_encryption_lecture_14"
+              "icon": "lucide-file",
+              "title": "18-password-hashing"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -116,8 +112,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 303.8999938964844,
-    "collapsed": true
+    "width": 303.8999938964844
   },
   "right": {
     "id": "6746306fa571459e",
@@ -245,10 +240,12 @@
       "slide-note:Slide Note Block Generator": false
     }
   },
-  "active": "07f5f45d99cdce91",
+  "active": "eaf23f3a502c1941",
   "lastOpenFiles": [
-    "slides/authenticated_encryption_lecture_14.pdf",
+    "password_hashing_lecture_15.pdf",
     "cryptography/symmetric-cryptography/notes/17-authenticated-encryption.md",
+    "cryptography/symmetric-cryptography/notes/18-password-hashing.md",
+    "slides/authenticated_encryption_lecture_14.pdf",
     "cryptography/symmetric-cryptography/notes/14-hash-constructions.md",
     "images/Pasted image 20261204145751.png",
     "slides/hash_constructions_i_lecture_11.pdf",
