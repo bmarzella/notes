@@ -58,3 +58,5 @@ Input: Message $x$ of length $L \geq 2^l$
 - Chaining variables: $z_{0}, \dots,z_{b}$, intermediate hash values
 - Padding block: Additional bits added to reach multiple of $n'$
 
+**Any collision in $H$ implies a collision in $G$** -> 
+
