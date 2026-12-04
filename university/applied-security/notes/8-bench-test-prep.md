@@ -50,6 +50,9 @@ ii) RIPA allows for compelling of passkeys
 
 (iii) Even if video files on the SD card have been deleted, it might be possible to recover them from stale filesystem blocks. 
 -> I guess?
+
 (iv) If the SD card is corrupted, you can likely recover the video from network logs retained by the camera owner’s internet service provider. 
 
+
 (v) Before imaging the SD card, it is good practice to dump the camera’s firmware physically, e.g. via JTAG, UART shell, or by reading the flash chip directly.
+->
