@@ -7,4 +7,7 @@ Want to verify passwords without storing them. So, store a hash and compare when
 Store user IDs and hashed passwords. The issue is that passwords are not random! 10% of users choose a password from the top 25.
 
 **Dictionary Attack:** Try every password from a list of common passwords. Even if we implement rate limiting, attacker could use a botnet with multiple IPs.
-If they get their hands on the table, they could do 
+If they get their hands on the table, they could do an offline attack and find the password without burning through limited login attempts.
+
+# Preprocessing Attacks
+Attacker can precompute a has
