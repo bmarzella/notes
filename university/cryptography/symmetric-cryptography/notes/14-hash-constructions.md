@@ -44,4 +44,8 @@ But in the real world, we need variable-length capability.
 
 ## Algorithm
 
-Input: Message $x$ of length L \geq 2^l$
+Input: Message $x$ of length $L \geq 2^l$
+
+1. Pad $x$ using a secure padding scheme to a multiple of $n'$ bits
+2. Parse padded string as blocks $x_{1}, x_{2},\dots,x_{b}$, each $n'$ bits wide
+3. Initialise the i
