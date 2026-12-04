@@ -100,8 +100,8 @@ void sign_value(char *value, unsigned short size) {
 
 if(size > 10**42**), malloc(10**24**)
 so 3
-Double free? -> 9, idk he didnt say
 
+### Part 2
 i involves knowing a prime factor
 
 - **LEARN THESE FORMULAE**
