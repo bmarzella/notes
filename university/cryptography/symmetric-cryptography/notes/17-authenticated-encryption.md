@@ -28,5 +28,6 @@ Three approaches:
 - Sender computes the ciphertext and tag, sends both.
 - Receiver decrypts the ciphertext, if the message is valid, then verify the tag.
 
-
+Issues:
+MAC may leak information:
 
