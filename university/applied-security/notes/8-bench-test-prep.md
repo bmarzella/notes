@@ -38,4 +38,5 @@ Assume you wanted to make the program directly execute loggedOn() (which is at a
 (i) No, the passphrase is never stored to disk and further, undeleting would require the derived decryption key to access the filesystem in the first place. 
 (ii) Yes, RIPA 2000 (Part III, s.49) can compel the suspect to reveal it.
 
-*Undeleting requ*
+i) Undeleting requires the raw file-system, in this case we wouldn't have it
+ii) RIPA allows for compelling of 
