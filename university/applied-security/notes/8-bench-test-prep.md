@@ -97,3 +97,5 @@ void sign_value(char *value, unsigned short size) {
 9 free(local); 
 }
 ```
+
+Double free?, 9
