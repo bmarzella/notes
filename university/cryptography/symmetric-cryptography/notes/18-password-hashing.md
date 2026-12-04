@@ -23,6 +23,6 @@ Add a random string to each password.
 
 Now, preprocessing attacks must cover every possible salt x every possible password. Now barely (if at all) feasible to compute a dictionary. Need to see the salts alongside the hashes.
 $$
-Adv
+Adv_{H}^{\text{preimage}(S,T)} \leq \frac{ST}{|S|\cdot|D|} + \frac{T}{|D|}
 $$
 
