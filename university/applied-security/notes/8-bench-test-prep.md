@@ -104,4 +104,5 @@ Double free? -> 9, idk he didnt say
 
 i involves knowing a prime factor
 
+- **LEARN THESE FORMULAE**
 
