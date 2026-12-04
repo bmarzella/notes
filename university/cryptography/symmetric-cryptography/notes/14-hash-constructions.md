@@ -58,5 +58,5 @@ Input: Message $x$ of length $L \geq 2^l$
 - Chaining variables: $z_{0}, \dots,z_{b}$, intermediate hash values
 - Padding block: Additional bits added to reach multiple of $n'$
 
-**Any collision in $H$ implies a collision in $G$** -> 
+**Any collision in $H$ implies a collision in $G$** -> If an attacker manages to break $H$ by finding a collision, then we can immediately break $G$. Therefore, if we can prove $G$ is secure (which is,) 
 
