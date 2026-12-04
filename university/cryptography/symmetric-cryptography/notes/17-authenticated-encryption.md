@@ -42,4 +42,9 @@ Sender computes the tag, then encrypts alongside the plaintext and sends the res
 Vulnerable to padding oracle vulnerabilities, though technical depth is out of scope.
 
 1. We are sending a ciphertext. If we try and decrypt it, it'll only be valid if the padding blocks used in (something) is valid?
-2. POODLE lets us try a bunch of de
+2. POODLE lets us try a bunch of decryptions to something and something padding block.
+
+asd
+1. Adversary gets valid ciphertext, broken up into blocks. Last block is padding.
+2. Take ciphertext, replace last block with $C_{1}$, attempt to decrypt second-to-last block?
+3. 
