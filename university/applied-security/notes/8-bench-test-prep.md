@@ -81,3 +81,5 @@ ii) RIPA allows for compelling of passkeys
 Add uses more than double
 
 Looks like low, high, low, high..., so DADADADDDA
+
+## Fault Injection & Memory Safety
