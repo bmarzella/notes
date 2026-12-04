@@ -102,5 +102,6 @@ if(size > 10**42**), malloc(10**24**)
 so 3
 Double free? -> 9, idk he didnt say
 
+i involves knowing a prime factor
 
 
