@@ -26,4 +26,8 @@ So, we want to **transform fixed-length into variable-length**
 But in the real world, we need variable-length capability.
 # Merkle-Damgård Transform
 **Input:** Compression function $G$, takes bit string of size $n+n'$ and outputs bit string of size $n$, where $n + n' \geq 2n$.
-**Output:** Hash function $H$ takes a string of any siz
+**Output:** Hash function $H$ takes a bit string of any size and outputs a bit string of size $n$.
+
+**Parameters:**
+- $l \geq n'$: Length encoding parameter
+- $IV \geq {0,1}^n$: 
