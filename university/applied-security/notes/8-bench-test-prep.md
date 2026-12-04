@@ -98,4 +98,6 @@ void sign_value(char *value, unsigned short size) {
 }
 ```
 
+if(size > 1042), malloc(**1024**)
+
 Double free? -> 9
