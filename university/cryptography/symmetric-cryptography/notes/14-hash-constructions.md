@@ -25,4 +25,5 @@ So, we want to **transform fixed-length into variable-length**
 
 But in the real world, we need variable-length capability.
 # Merkle-Damgård Transform
-**Input**: Compression 
+**Input**: Compression function $G$, takes bit string of size $n+n'$ and outputs bit string of size $n$, where $n + n' \geq 2n$.
+**utput:**
