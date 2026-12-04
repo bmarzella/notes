@@ -30,5 +30,8 @@ Assume you wanted to make the program directly execute loggedOn() (which is at a
 - Buffer is 16 bytes, so need to fill that out first of all
 - Need to fill out the RBP too, 
 - So, `AAAAAAAABBBBBBBB` -> buffer bytes, `DONTCARE` -> RBP bytes, `LOGMEIN!` -> RIP
-
+### Notes
+1. Might as to write it in
 ## Forensics
+***You are called to a crime scene to carry out a forensics investigation in the UK. Assume that you find a fully-patched Windows 11 laptop fully powered down. Bitlocker full-disk encryption is configured to use a passphrase to unlock the device. Can you (i) (assuming the passphrase is sufficiently complex) use the “undelete” function to recover the passphrase and (ii) is there a legal way to gain access?***
+
