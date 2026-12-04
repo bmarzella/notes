@@ -1,0 +1,30 @@
+![[authenticated_encryption_lecture_14.pdf]]
+
+Sometimes we want some things to be public, like identity on the blockchain, for example
+
+Previously
+- Encrpytion provides confidentiallity
+- MACs integrity
+- Often need both
+
+## Encryption Forgeability Game
+
+- Essentially the same as the MAC game, but adversary produces a ciphertext and a tag instead of plaintext and a tag.
+- If the adversary's message decrypts successfully with a valid tag from a plaintext that they didn't query, then they win.
+
+A scheme is Authenticated Encryption secure if it wins the game above and 
+
+# Generic Constructions
+Assuming we have secure MACs and secure encryption schemes, how do we combine them securely (because it is possible to do so insecurely)
+
+Three approaches:
+1. Encrypt-and-authenticate
+	- Do both separately in parallel
+2. Authenticate-then-encrypt
+	- Compute the tag, then encrypt the message and tag together
+3. Encrypt-then-authenticate
+	- Encrypt the message, compute tag over ciphertext
+## Encrypt and Authenticate
+Sender computes the ciphertext and tag, sends both.
+Receiver decrypts the ciphertext, if the message is valid, then verify the tag.
+
