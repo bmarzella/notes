@@ -59,3 +59,14 @@ ii) RIPA allows for compelling of passkeys
 -> *Before*, taking the camera apart isnt the first think you should do
 
 ### Question 2
+(i) Check the manufacturer’s website for firmware updates to extract the key from. 
+-> If we can find the key externally , there's no risk of altering the evidence
+
+(ii) Buy a second, identical camera. Monitor its network traffic to check whether it downloads firmware updates over HTTP/FTP, from which the key can be extracted. 
+-> Again, externally, wouldn't alter evidence
+
+(iii) Take the camera from the crime scene apart and extract its firmware e.g. through UART, JTAG, or by reading a flash memory chip. Then search for the AES key in the binary.
+
+(iv) Buy a second, identical camera and extract its firmware e.g. through UART, JTAG, or by reading a flash memory chip. Then search for the AES key in the binary.
+
+(v) Start a GPU-backed search over all possible 128-bit keys to decrypt the videos.
