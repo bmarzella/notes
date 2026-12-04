@@ -42,6 +42,7 @@ ii) RIPA allows for compelling of passkeys
 
 ## IoT & Forensics
 
+### Question 1
 (i) You can easily obtain a legal order for the video footage from the cloud provider. 
 -> *Unknown company, limited diplomatic contact*, probably not easy
 
@@ -55,4 +56,6 @@ ii) RIPA allows for compelling of passkeys
 -> not likely, wont retain a full traffic dump
 
 (v) Before imaging the SD card, it is good practice to dump the camera’s firmware physically, e.g. via JTAG, UART shell, or by reading the flash chip directly.
--> *Before*, taking
+-> *Before*, taking the camera apart isnt the first think you should do
+
+### Question 2
