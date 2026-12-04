@@ -43,4 +43,13 @@ ii) RIPA allows for compelling of passkeys
 ## IoT & Forensics
 
 (i) You can easily obtain a legal order for the video footage from the cloud provider. 
-(ii) The SD card must be imaged through a write blocker to avoid modifications. (iii) Even if video files on the SD card have been deleted, it might be possible to recover them from stale filesystem blocks. (iv) If the SD card is corrupted, you can likely recover the video from network logs retained by the camera owner’s internet service provider. (v) Before imaging the SD card, it is good practice to dump the camera’s firmware physically, e.g. via JTAG, UART shell, or by reading the flash chip directly.
+-> *Unknown company, limited diplomatic contact*, probably not easy
+
+(ii) The SD card must be imaged through a write blocker to avoid modifications. 
+-> Yeah
+
+(iii) Even if video files on the SD card have been deleted, it might be possible to recover them from stale filesystem blocks. 
+-> I guess?
+(iv) If the SD card is corrupted, you can likely recover the video from network logs retained by the camera owner’s internet service provider. 
+
+(v) Before imaging the SD card, it is good practice to dump the camera’s firmware physically, e.g. via JTAG, UART shell, or by reading the flash chip directly.
