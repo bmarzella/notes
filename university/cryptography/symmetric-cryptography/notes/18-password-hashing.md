@@ -14,7 +14,10 @@ Attacker can precompute a hash table before a server breach, take the brunt of t
 
 1. Dictionary of likely passwords
 2. Attacker has S space and can make T queries
-3. Probability of finding preimage: (slide)
+3. Probability of finding preimage: 
+$$
+Adv_{H}^{\text{preimage}(S,T)} \leq \frac{ST}{|D|} + \frac{T}{|D|}
+$$
 # Salt
 Add a random string to each password.
 - Generate random salt when registering password.
