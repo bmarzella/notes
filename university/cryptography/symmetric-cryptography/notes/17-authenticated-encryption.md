@@ -25,6 +25,8 @@ Three approaches:
 3. Encrypt-then-authenticate
 	- Encrypt the message, compute tag over ciphertext
 ## Encrypt and Authenticate
-Sender computes the ciphertext and tag, sends both.
-Receiver decrypts the ciphertext, if the message is valid, then verify the tag.
+- Sender computes the ciphertext and tag, sends both.
+- Receiver decrypts the ciphertext, if the message is valid, then verify the tag.
+
+
 
