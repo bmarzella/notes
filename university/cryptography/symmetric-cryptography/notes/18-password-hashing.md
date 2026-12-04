@@ -16,4 +16,9 @@ Attacker can precompute a hash table before a server breach, take the brunt of t
 2. Attacker has S space and can make T queries
 3. Probability of finding preimage: (slide)
 # Salt
-Add a random string 
+Add a random string to each password.
+- Generate random salt when registering password.
+- Everyone gets a fresh, random salt.
+- Hash password with salt, and store them alongside eachother.
+
+Now, preprocessing attacks must cover every possible salt x every possible password. No longer feasible.
