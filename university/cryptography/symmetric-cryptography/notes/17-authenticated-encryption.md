@@ -37,4 +37,5 @@ Issues:
 So, problematic.
 
 ## Authenticate-then-Encrypt
-Sender computes the tag, then 
+Sender computes the tag, then encrypts alongside the plaintext and sends the result. Receiver computes the plaintext, then verifies from the tag.
+
