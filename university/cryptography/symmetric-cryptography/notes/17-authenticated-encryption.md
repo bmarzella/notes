@@ -53,4 +53,7 @@ asd
 
 This attack killed SSL 3.0!
 
-## Encrypt-then-Authentic
+## Encrypt-then-Authenticate
+Encrypt ciphertext, compute tag on ciphertext. Send both (tag is plaintext). Tag will reveal info about ciphertext, but that's fine.
+
+1. Tag verification happens before decryption, 
