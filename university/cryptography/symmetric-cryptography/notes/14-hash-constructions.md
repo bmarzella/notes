@@ -87,4 +87,8 @@ Example ($n' = 8, l = 3$):
 
 Important: Even if message length is multiple of $n'$, still add full $n'$-bit padding block
 ### Zero-Padding Attack
-Lets take a naive appr
+Lets take a naive approach where we pad with only zeroes. $n=n'=4$.
+
+- Message 1: x=`10`
+- Zero-pad that to $n$ (4) bits: `1000`
+- Hash: $H(10) = 
