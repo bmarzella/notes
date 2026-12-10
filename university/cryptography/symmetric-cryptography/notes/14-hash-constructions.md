@@ -67,7 +67,6 @@ Each compression:
 2. Produces an $n$ bit value
 3. Final output is the has value
 ## Padding Schemes and Security
-
 ### Padding block structure
 $$PB = 1 \space ||\space 0^k\space||\space ⟨L⟩_{l}$$
 - First bit is always 1
@@ -98,4 +97,10 @@ Lets take a naive approach where we pad with only zeroes. $n=n'=4$.
 
 Notice that $H(10) = H(100)$, we've collided without breaking the compression function!
 
-So why does standard padding work?
+So why does our padding work?
+1. Length encoding prevents different-length messages colliding
+2. Initial `1` bit uniformity ensures unambiguous parsing
+3. Security proof relies on proper padding
+
+### Merkle-Damgard Security
+
