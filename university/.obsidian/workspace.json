@@ -13,30 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "cryptography/symmetric-cryptography/notes/18-password-hashing.md",
+                "file": "cryptography/symmetric-cryptography/notes/13-random-oracle.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "18-password-hashing"
-            }
-          }
-        ]
-      },
-      {
-        "id": "a568973fe8f7fe0e",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "7eefa073c7989704",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "images/password_hashing_lecture_15.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "password_hashing_lecture_15"
+              "title": "13-random-oracle"
             }
           }
         ]
@@ -231,20 +213,21 @@
   },
   "active": "f83ce1c40ad46961",
   "lastOpenFiles": [
+    "cryptography/symmetric-cryptography/notes/13-hash-functions.md",
+    "slides/hash_functions_lecture_10(1).pdf",
+    "cryptography/symmetric-cryptography/notes/13-random-oracle.md",
+    "cryptography/symmetric-cryptography/notes/18-password-hashing.md",
     "cryptography/symmetric-cryptography/notes/17-authenticated-encryption.md",
     "cryptography/symmetric-cryptography/notes/14-hash-constructions.md",
     "images/password_hashing_lecture_15.pdf",
-    "cryptography/symmetric-cryptography/notes/18-password-hashing.md",
     "slides/authenticated_encryption_lecture_14.pdf",
     "images/Pasted image 20261204145751.png",
     "slides/hash_constructions_i_lecture_11.pdf",
-    "cryptography/symmetric-cryptography/notes/13-hash-functions.md",
     "slides/week20-bench-test-prep.pdf",
     "applied-security/notes/8-bench-test-prep.md",
     "images/Pasted image 20261204134324.png",
     "cryptography/symmetric-cryptography/to-do.md",
     "images/Pasted image 20261202124212.png",
-    "slides/hash_functions_lecture_10(1).pdf",
     "images/Pasted image 20261202130758.png",
     "images/Pasted image 20261202130746.png",
     "images/Pasted image 20261202130526.png",
@@ -256,7 +239,6 @@
     "cryptography/symmetric-cryptography/notes/11-message-authentication-codes.md",
     "cryptography/symmetric-cryptography/notes/10-psuedorandom-functions.md",
     "cryptography/symmetric-cryptography/notes/x-hash-attack.md",
-    "cryptography/symmetric-cryptography/notes/13-random-oracle.md",
     "cryptography/symmetric-cryptography/notes/8-attacking-block-ciphers.md",
     "cryptography/symmetric-cryptography/notes/sketch.md",
     "cryptography/symmetric-cryptography/notes/7-block-ciphers.md",
