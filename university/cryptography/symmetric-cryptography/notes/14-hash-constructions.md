@@ -101,4 +101,7 @@ So why does our padding work?
 ### Merkle-Damgard Security
 Recall our and adapt our earlier theorem, if 𝐺 is collision-resistant, then Merkle-Damgård construction 𝐻 is collision-resistant.
 
-**P
+**Proof**: Show any collision in $H$ gives a collision in $G$
+Let $x \neq x'$ with $H(x) = H(x')$ and lengths, $L,L'$, i.e., assume that H has a collision.
+
+**Case 1**
