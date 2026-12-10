@@ -91,4 +91,9 @@ Lets take a naive approach where we pad with only zeroes. $n=n'=4$.
 
 - Message 1: x=`10`
 - Zero-pad that to $n$ (4) bits: `1000`
-- Hash: $H(10) = 
+- Hash: $H(10) = G(IV || 1000)$
+- Message 2: x' = 100
+- Zero-pad: `1000`
+- Hash: $H(100) = G(IV || 1000)$
+
+Notice that $H_{10} = H_{100}$
