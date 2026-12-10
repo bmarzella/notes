@@ -196,4 +196,6 @@ SHA-3 note:
 
 ![[Pasted image 20261210125220.png]]
 
-**Lessons**: Be strict on what is considered secure, and continuously review for e 
+**Lessons**: 
+1. Include security margins, for example, if an attack can't be done above 10 rounds, implement 64 rounds, not 12.
+2. 
