@@ -145,4 +145,4 @@ Practical challenges:
 	- For example, if keys are related, then related-key attacks are possible 
 - Thus, we can't just rely on security proof for ideal ciphers, we need to look at individual constructions of davies-meyer
 
-## Real-Wolrd H
+## Real-World Hash Functions
