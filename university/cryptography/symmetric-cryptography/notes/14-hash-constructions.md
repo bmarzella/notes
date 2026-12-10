@@ -109,4 +109,4 @@ Let $x \neq x'$ with $H(x) = H(x')$ and lengths, $L,L'$, i.e., assume that H has
 2. Last compression calls have different inputs but produce the same output.
 3. Thus, collision in G, proof by contradiction.
 
-$H$ is built out of $G$, so if, in this case, $H$ collides, then the very last step of Merkle-Damgard must produce the same final output for $x$ and $x'$, i.e., $G(z_{i-1} || x) = G(z'_{i-1} || x')$. Our assumption includes that $L \neq L'$, thus, the final 
+$H$ is built out of $G$, so if, in this case, $H$ collides, then the very last step of Merkle-Damgard must produce the same final output for $x$ and $x'$, i.e., $G(z_{i-1} || x_{k}) = G(z'_{i-1} || x'_{k})$. Our assumption includes that $L \neq L'$ and the final block of $x$ and $x'$ encodes the length, so must be distinct. Thus, $G$ produces the same output on two different inputs, a collision. We know that $G$ is collision-resistant, so  
