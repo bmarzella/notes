@@ -101,7 +101,7 @@ So why does our padding work?
 ### Merkle-Damgard Security
 Recall our and adapt our earlier theorem, if 𝐺 is collision-resistant, then Merkle-Damgård construction 𝐻 is collision-resistant.
 
-**Proof**: Show any collision in $H$ gives a collision in $G$
+**Proof**: Show any collision in $H$ gives a collision in $G$.
 Let $x \neq x'$ with $H(x) = H(x')$ and lengths, $L,L'$, i.e., assume that H has a collision.
 #### Case 1: $L \neq L'$
 *Different message lengths*
@@ -115,4 +115,4 @@ $H$ is built out of $G$, so if $H$ collides in this case, the very last step of 
 1. Find first position where chaining variables differ
 2. Collision occurs in next compression call
 
-Similar to case 1, however instead of knowing for sure that the final compression call is different (due to different length encodings), we just know that the same process on two distinct $x$s produced the same hash, so we look for the first pair of $G$ calls where the inputs have changed (presumably its possible for the process to be the exact same up to a certain point, but if $x \neq x'$ then at some point they must branch) 
+Similar to case 1, however instead of knowing for sure that the final compression call is different (due to different length encodings), we just knowo first pair of $G$ calls where the inputs have changed (presumably its possible for the process to be the exact same up to a certain point, but if $x \neq x'$ then at some point they must branch). 
