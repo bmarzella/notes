@@ -115,4 +115,4 @@ $H$ is built out of $G$, so if $H$ collides in this case, the very last step of 
 1. Find first position where chaining variables differ
 2. Collision occurs in next compression call
 
-Similar to case 1, however instead of knowing for sure that the final compression call is different (due to different length encodings), we just know that the same process on two distinct $x$s produced the same hash, so one 
+Similar to case 1, however instead of knowing for sure that the final compression call is different (due to different length encodings), we just know that the same process on two distinct $x$s produced the same hash, so we look for the first pair of $G$ calls where the inputs have changed (presumably its possible for the process to be the exact same up to a certain point, but if x$)
