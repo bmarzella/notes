@@ -104,4 +104,8 @@ Recall our and adapt our earlier theorem, if 𝐺 is collision-resistant, then M
 **Proof**: Show any collision in $H$ gives a collision in $G$
 Let $x \neq x'$ with $H(x) = H(x')$ and lengths, $L,L'$, i.e., assume that H has a collision.
 
-**Case 1**
+#### Case 1: $L \neq L'$
+*Different message lengths*
+1. Final blocks differ in length encoding.
+2. Last compression calls have different inuputs
+3. 
