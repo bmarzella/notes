@@ -183,4 +183,15 @@ Design
 - More rounds for increased security margin
 
 Current status:
-- 
+- No practical attacks on any SHA-2 variant
+- SHA-256 widely deployed in many applications 
+- Expected to remain secure for foreseeable future 
+
+SHA-3 note:
+- SHA-3 exists (2015) but coexists with SHA-2 
+- Different internal structure (sponge construction) 
+- SHA-2 still preferred in most application
+
+## Evolution and Lessons
+
+![[Pasted image 20261210125220.png]]

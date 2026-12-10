@@ -231,10 +231,11 @@
       "slide-note:Slide Note Block Generator": false
     }
   },
-  "active": "bfd9983886c70439",
+  "active": "f83ce1c40ad46961",
   "lastOpenFiles": [
-    "cryptography/symmetric-cryptography/notes/14-hash-constructions.md",
+    "Pasted image 20261210125220.png",
     "slides/hash_constructions_i_lecture_11.pdf",
+    "cryptography/symmetric-cryptography/notes/14-hash-constructions.md",
     "cryptography/symmetric-cryptography/notes/13-random-oracle.md",
     "cryptography/symmetric-cryptography/notes/13-hash-functions.md",
     "slides/hash_functions_lecture_10(1).pdf",
