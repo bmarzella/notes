@@ -133,5 +133,8 @@ Built out of a block cipher $F$ with:
 In Merkle-Damgård context: $𝑧_{i} = 𝐺(𝑥_{i}, 𝑧_{i-1}) = 𝐹_{x_{i}} (𝑧_{i-1}) \oplus 𝑧_{i-1}$
 
 XOR ensures that the compression function isn't invertible
+### Davies-Meyer Security
+***If $F$ is an ideal cipher, then Davies-Meyer satisfies security.***
 
-### Davies-Me
+Ideal cipher assumptions:
+1. $F$ behaves independently as long as the key is di
