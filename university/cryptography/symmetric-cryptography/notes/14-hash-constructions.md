@@ -39,19 +39,15 @@ But in the real world, we need variable-length capability.
 3. Process blocks sequentially using $G$
 4. Chain the outputs. Compress block, use prev compressed result + this block and compress again. repeat until we've done this for every block
 5. Return final output
-
 **Sequential chaining maintains security**
-
 ## Algorithm
 Input: Message $x$ of length $L \geq 2^l$
-
 1. Pad $x$ using a secure padding scheme to a multiple of $n'$ bits
 2. Parse padded string as blocks $x_{1}, x_{2},\dots,x_{b}$, each $n'$ bits wide
 3. Initialise the initialisation vector: $z_{0} \leftarrow IV$
 4. For $i=1$ to $b: z_{i}\leftarrow G(z_{i-1} || x_{i})$
 	- For each block, compress the concatenation of the result of the previous block compression and this raw of this one.
 5. Return result, $z_{b}$
-
 **Terminology:**
 - Message blocks: $x_{1}, x_{2},\dots,x_{b}$, input blocks after padding
 - Chaining variables: $z_{0}, \dots,z_{b}$, intermediate hash values
@@ -103,4 +99,6 @@ So why does our padding work?
 3. Security proof relies on proper padding
 
 ### Merkle-Damgard Security
+Recall our and adapt our earlier theorem, if 𝐺 is collision-resistant, then Merkle-Damgård construction 𝐻 is collision-resistant.
 
+**P
