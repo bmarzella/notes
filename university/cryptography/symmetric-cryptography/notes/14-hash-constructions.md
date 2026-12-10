@@ -179,4 +179,8 @@ Current standard, with variants:
 Design
 - All use Merkle-Damgård transform
 - Improved compression functions vs SHA-1
-- Different internal word sizes (32-bit vs 64-bit) • More rounds for increased security margin
+- Different internal word sizes (32-bit vs 64-bit) 
+- More rounds for increased security margin
+
+Current status:
+- 
