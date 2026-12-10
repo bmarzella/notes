@@ -62,6 +62,6 @@ Input: Message $x$ of length $L \geq 2^l$
 
 ![[Pasted image 20261204145751.png]]
 
-Each compression 
+Each compression $z_{i}$ = 
 
 
