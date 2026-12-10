@@ -197,5 +197,5 @@ SHA-3 note:
 ![[Pasted image 20261210125220.png]]
 
 **Lessons**: 
-1. Include security margins, for example, if an attack can't be done above 10 rounds, implement 64 rounds, not 12.
-2. 
+1. Include security margins, for example, if an attack can't be done above 10 rounds, implement 64 rounds, not 12, or use a 256 bit key even if 128 is considered secure.
+2. Constantly attack a 
