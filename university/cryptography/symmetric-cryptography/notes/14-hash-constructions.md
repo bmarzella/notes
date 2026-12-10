@@ -129,3 +129,5 @@ Built out of a block cipher $F$ with:
 - $m$: data input, often chaining variable
 - $F_{x(m)}$: Encrypt $m$ under key $x$
 - Final XOR with plaintext $m$
+
+In Merkle-Damgård context: $𝑧𝑖{i} = 𝐺(𝑥_{i}, 𝑧_{i-1}) = 𝐹𝑥𝑖 (𝑧𝑖−1)  𝑧𝑖−1$
