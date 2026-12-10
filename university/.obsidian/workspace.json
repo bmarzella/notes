@@ -22,24 +22,6 @@
             }
           }
         ]
-      },
-      {
-        "id": "da0cfb830adee2f8",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "2d3a55e08b44043d",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "applied-security/lectures/week17-side-channels-1.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "week17-side-channels-1"
-            }
-          }
-        ]
       }
     ],
     "direction": "vertical"
