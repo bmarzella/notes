@@ -146,3 +146,10 @@ Practical challenges:
 - Thus, we can't just rely on security proof for ideal ciphers, we need to look at individual constructions of davies-meyer
 
 ## Real-World Hash Functions
+### MD5
+Designed using Merkle-Damgard
+Specifications:
+1. 512 bit input blocks -> 128 bit output
+2. 4 rounds, 16 steps per round
+3. Davis-Meyer style compression functions
+Originally believes to be collision-resistant
