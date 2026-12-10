@@ -165,5 +165,9 @@ Specifications:
 - 512-bit input blocks → 160-bit output
 - Merkle-Damgård transform
 - Compression function inspired by MD5 but improved
+
 Security evolution:
-- Originally considered secure, but attacks developed show
+- Originally considered secure, but attacks developed showing vulnerabilities
+- In a similar state to MD5, collision resistance is broken but preimage resistance is still intact
+- Deprecated for collision-resistance applications, but allowed for HMAC and other non-collision uses
+## SHA 
