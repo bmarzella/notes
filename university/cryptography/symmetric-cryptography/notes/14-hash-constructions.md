@@ -139,4 +139,7 @@ XOR ensures that the compression function isn't invertible
 Ideal cipher assumptions:
 1. $F$ behaves independently on different keys, even if the difference is only one bit
 2. $F$ behaves pseudorandomly 
+
 Practical challenges:
+- Real block ciphers may not satisfy ideal cipher assumptions
+- If keys are 
