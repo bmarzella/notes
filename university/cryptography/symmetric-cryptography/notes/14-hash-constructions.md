@@ -130,4 +130,8 @@ Built out of a block cipher $F$ with:
 - $F_{x(m)}$: Encrypt $m$ under key $x$
 - Final XOR with plaintext $m$
 
-In Merkle-Damgård context: $𝑧𝑖{i} = 𝐺(𝑥_{i}, 𝑧_{i-1}) = 𝐹𝑥𝑖 (𝑧𝑖−1)  𝑧𝑖−1$
+In Merkle-Damgård context: $𝑧_{i} = 𝐺(𝑥_{i}, 𝑧_{i-1}) = 𝐹_{x_{i}} (𝑧_{i-1}) \oplus 𝑧_{i-1}$
+
+XOR ensures that the compression function isn't invertible
+
+### Davies-Me
