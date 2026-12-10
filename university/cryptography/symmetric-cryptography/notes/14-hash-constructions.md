@@ -67,7 +67,12 @@ Each compression:
 2. Produces an $n$ bit value
 3. Final output is the has value
 ## Padding Schemes and Security
-Padding block structure: $PB = 1 || 0^k || <>$
+Padding block structure: $PB = 1 \space ||\space 0^k\space||\space ⟨L⟩_{l}$
+
+Where:
+- First bit is always 1
+- $k$ zero bits to reach correct length 
+- Last $l$ bits encode mesage 
 
 
 
