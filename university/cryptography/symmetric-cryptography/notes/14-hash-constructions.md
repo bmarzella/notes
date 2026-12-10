@@ -62,6 +62,9 @@ Input: Message $x$ of length $L \geq 2^l$
 
 ![[Pasted image 20261204145751.png]]
 
-Each compression $z_{i}$ = 
+Each compression:
+1. Takes the $n$ bit chaining variable + $n'$ bit message block
+2. Produces an $n$ bit value
+3. Fina output is the has value
 
 
