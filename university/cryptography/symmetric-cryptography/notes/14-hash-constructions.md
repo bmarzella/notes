@@ -137,4 +137,6 @@ XOR ensures that the compression function isn't invertible
 ***If $F$ is an ideal cipher, then Davies-Meyer satisfies security.***
 
 Ideal cipher assumptions:
-1. $F$ behaves independently as long as the key is di
+1. $F$ behaves independently on different keys, even if the difference is only one bit
+2. $F$ behaves pseudorandomly 
+Practical challenges:
