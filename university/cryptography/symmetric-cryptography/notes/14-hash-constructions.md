@@ -72,14 +72,19 @@ Each compression:
 $$PB = 1 \space ||\space 0^k\space||\space ⟨L⟩_{l}$$
 - First bit is always 1
 - $k$ zero bits to reach correct length 
-- Last $l$ bits encode mesage length $L$ in binary
-
+- Last $l$ bits encode message length $L$ in binary
 ### Padding Algorithm
 1. Append bit $1$ to message $x$
 2. Append k$ zero bits so total length $= n' - l (n' \text{ mod } n' )$
-	-  asd
 3. Append $l$-bit encoding of original message length $L$
 4. Result has length that's a multiple of $n'$
 
+Example ($n' = 8, l = 3$):
+* Message: `10` (length 2)
+* Add `1`: `101`
+* Add zeros: `10100` (5 bits, need $8-3=5$ total before length)
+* Add length: `10100010` (length $2 = \texttt{010}$ in 3 bits)
 
-
+Important: Even if message length is multiple of $n'$, still add full $n'$-bit padding block
+### Zero-Padding Attack
+Lets take a naive appr
