@@ -58,7 +58,6 @@ Input: Message $x$ of length $L \geq 2^l$
 - Padding block: Additional bits added to reach multiple of $n'$
 
 **Any collision in $H$ implies a collision in $G$** -> If an attacker manages to break $H$ by finding a collision, then we can immediately break $G$. Therefore, if we can prove $G$ is secure (which we established is simpler to do), then we imply that $H$ is collision-resistant.
-
 ## Diagram
 
 ![[Pasted image 20261204145751.png]]
