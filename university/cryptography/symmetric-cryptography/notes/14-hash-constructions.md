@@ -160,4 +160,10 @@ Originally believed to be collision-resistant, but has been completely broken:
 - Forged Microsoft code signing certificates by exploiting MD5 collisions
 - Meant that malware was able to mask as legitimate Microsoft update
 - Learned that MD5 must not be used where collision resistance is necessary.
-##
+## SHA-1
+Specifications:
+- 512-bit input blocks → 160-bit output
+- Merkle-Damgård transform
+- Compression function inspired by MD5 but improved
+Security evolution:
+- Originally considered secure, but attacks developed show
