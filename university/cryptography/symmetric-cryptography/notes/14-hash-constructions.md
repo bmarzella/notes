@@ -110,3 +110,9 @@ Let $x \neq x'$ with $H(x) = H(x')$ and lengths, $L,L'$, i.e., assume that H has
 3. Thus, collision in G, proof by contradiction.
 
 $H$ is built out of $G$, so if $H$ collides in this case, the very last step of Merkle–Damgård must produce the same final output for $x$ and $x'$, i.e., $G(z_{k-1} \,\Vert{}\, x_{k}) = G(z'_{k'-1} \,\Vert{}\, x'_{k'})$. Our assumption includes that $L \neq L'$, and since the final blocks $x_k$ and $x'_{k'}$ encode the respective message lengths, they must be distinct ($x_k \neq x'_{k'}$). Thus, $G$ produces the same output on two different inputs—a collision. Since $G$ is collision-resistant, we have reached a contradiction; therefore, $H$ cannot collide when $L \neq L'$.
+#### Case 2: $L = L'$
+*Same message lengths*
+1. Find first position where chaining variables differ
+2. Collision occurs in next compression call
+
+Similar to case 1, however 
