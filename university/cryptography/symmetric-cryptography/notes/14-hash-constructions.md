@@ -121,3 +121,8 @@ Similar to case 1, however instead of knowing for sure that the final compressio
 
 Built out of a block cipher $F$ with:
 - $n'$ bit key
+- $n$ bit block length
+- Strong security
+
+**Construction:** $G(x,m) = F_{x}(m) \oplus m$
+- $x:$ 
