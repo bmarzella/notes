@@ -97,3 +97,5 @@ Lets take a naive approach where we pad with only zeroes. $n=n'=4$.
 - Hash: $H(100) = G(IV || 1000)$
 
 Notice that $H(10) = H(100)$, we've collided without breaking the compression function!
+
+So why does standard padding work?
