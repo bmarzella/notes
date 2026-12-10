@@ -65,6 +65,9 @@ Input: Message $x$ of length $L \geq 2^l$
 Each compression:
 1. Takes the $n$ bit chaining variable + $n'$ bit message block
 2. Produces an $n$ bit value
-3. Fina output is the has value
+3. Final output is the has value
+## Padding Schemes and Security
+Padding block structure: $PB = 1 || 0^k || <>$
+
 
 
