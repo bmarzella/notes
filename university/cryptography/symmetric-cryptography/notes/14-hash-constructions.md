@@ -107,5 +107,6 @@ Let $x \neq x'$ with $H(x) = H(x')$ and lengths, $L,L'$, i.e., assume that H has
 *Different message lengths*
 1. Final blocks differ in length encoding.
 2. Last compression calls have different inputs but produce the same output.
-3. If our assumption is true, then it must be that 
-4. 
+3. Thus, collision in G, proof by contradiction.
+
+If our assumption is true, then $G$ must also have a collision. Following down the Merkle-Damgard process, we eventually reach the final 
