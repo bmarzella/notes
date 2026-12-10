@@ -170,4 +170,13 @@ Security evolution:
 - Originally considered secure, but attacks developed showing vulnerabilities
 - In a similar state to MD5, collision resistance is broken but preimage resistance is still intact
 - Deprecated for collision-resistance applications, but allowed for HMAC and other non-collision uses
-## SHA 
+## SHA-2
+Current standard, with variants:
+- SHA-256: 256-bit output, 256-bit internal state, 64 rounds
+- SHA-384: 384-bit output, 512-bit internal state, 80 rounds 
+- SHA-512: 512-bit output, 512-bit internal state, 80 rounds
+
+Design
+- All use Merkle-Damgård transform
+- Improved compression functions vs SHA-1
+- Different internal word sizes (32-bit vs 64-bit) • More rounds for increased security margin
