@@ -195,3 +195,5 @@ SHA-3 note:
 ## Evolution and Lessons
 
 ![[Pasted image 20261210125220.png]]
+
+**Lessons**: Be strict on what is considered secure, and continuously review for e 
