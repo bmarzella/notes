@@ -191,11 +191,10 @@ SHA-3 note:
 - SHA-3 exists (2015) but coexists with SHA-2 
 - Different internal structure (sponge construction) 
 - SHA-2 still preferred in most application
-
 ## Evolution and Lessons
 
 ![[Pasted image 20261210125220.png]]
 
 **Lessons**: 
 1. Include security margins, for example, if an attack can't be done above 10 rounds, implement 64 rounds, not 12, or use a 256 bit key even if 128 is considered secure.
-2. Constantly attack a 
+2. Constantly attack so vulnerabilities can be found before threat actors do.
