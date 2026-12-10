@@ -78,7 +78,8 @@ $$PB = 1 \space ||\space 0^k\space||\space ⟨L⟩_{l}$$
 1. Append bit $1$ to message $x$
 2. Append k$ zero bits so total length $= n' - l (n' \text{ mod } n' )$
 	-  asd
-3. Append $l$-bit encoding of original message length L$
+3. Append $l$-bit encoding of original message length $L$
+4. Result has length that's a multiple of $n'$
 
 
 
