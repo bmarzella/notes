@@ -117,3 +117,7 @@ $H$ is built out of $G$, so if $H$ collides in this case, the very last step of 
 
 Similar to case 1, however instead of knowing for sure that the final compression call is different (due to different length encodings), we just know one pair of $G$ calls have different inputs but the same output, so we look for the first one where this is the case (presumably its possible for the process to be the exact same up to a certain point, but if $x \neq x'$ then at some point they must branch). 
 ## Davies-Meyer Compression Function
+**Goal:** Construction a compression function that takes an input string of length $n + n'$ and outputs a string of length $n$.
+
+Built out of a block cipher $F$ with:
+- $n'$ bit key
