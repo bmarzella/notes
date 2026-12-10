@@ -142,4 +142,4 @@ Ideal cipher assumptions:
 
 Practical challenges:
 - Real block ciphers may not satisfy ideal cipher assumptions
-- If keys are 
+	- For example, if keys are related, then related-key attacks are possible 
