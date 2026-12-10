@@ -145,8 +145,8 @@ Practical challenges:
 	- For example, if keys are related, then related-key attacks are possible 
 - Thus, we can't just rely on security proof for ideal ciphers, we need to look at individual constructions of davies-meyer
 
-## Real-World Hash Functions
-### MD5
+# Real-World Hash Functions
+## MD5
 Designed using Merkle-Damgard
 1. 512 bit input blocks -> 128 bit output
 2. 4 rounds, 16 steps per round
@@ -156,6 +156,8 @@ Originally believed to be collision-resistant, but has been completely broken:
 - Collisions can be found in under 1 minute on a standard PC
 - Attacks exploit compression function weaknesses
 - However still has preimage resistance, which means that attacks aren't really practical
-
-#### Flame malware (2012)
-- Forged Microsoft code signing cerficiate
+### Flame malware (2012)
+- Forged Microsoft code signing certificates by exploiting MD5 collisions
+- Meant that malware was able to mask as legitimate Microsoft update
+- Learned that MD5 must not be used where collision resistance is necessary.
+##
