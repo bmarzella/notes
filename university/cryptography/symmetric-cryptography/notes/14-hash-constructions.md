@@ -125,4 +125,7 @@ Built out of a block cipher $F$ with:
 - Strong security
 
 **Construction:** $G(x,m) = F_{x}(m) \oplus m$
-- $x:$ 
+- $x:$ key, often message block
+- $m$: data input, often chaining variable
+- $F_{x(m)}$: Encrypt $m$ under key $x$
+- Final XOR with plaintext $m$
