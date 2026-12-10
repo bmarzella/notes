@@ -148,12 +148,14 @@ Practical challenges:
 ## Real-World Hash Functions
 ### MD5
 Designed using Merkle-Damgard
-Specifications:
 1. 512 bit input blocks -> 128 bit output
 2. 4 rounds, 16 steps per round
 3. Davis-Meyer style compression functions
-Originally believed to be collision-resistant, but has been completely broken
 
+Originally believed to be collision-resistant, but has been completely broken:
 - Collisions can be found in under 1 minute on a standard PC
 - Attacks exploit compression function weaknesses
-- Still has preimage resistance 
+- However still has preimage resistance, which means that attacks aren't really practical
+
+#### Flame malware (2012)
+- Forged Microsoft code signing cerficiate
