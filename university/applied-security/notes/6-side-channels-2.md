@@ -39,4 +39,5 @@ To mitigate, we can implement `xtime()` as:
 ```
 Without going into too much detail, this results in the same thing, but will always execute regardless of the value of the MSB.
 
-Compilers might try to optimise and re-introduce the branch, so check 
+Compilers might try to optimise and re-introduce the branch, so make sure that doesn't happen! Also exploitable if a CPU doesn't take constant time for multiplications.
+On bigger CPUs, T-tables can be used (out of scope.)
