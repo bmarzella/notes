@@ -1,4 +1,5 @@
 # Remote Keyless Entry
 1. Fixed codes can be sniffed and replayed
 	- Garage doors, simple christmas lights
-2. Rolling co
+2. Rolling codes
+	- Every time we press remote control, counter is incremented, encrypted and sent, prevents replay attacks (don't accept the same counter twice)
