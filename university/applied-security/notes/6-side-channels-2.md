@@ -4,3 +4,5 @@
 Looking at 128-bit key with 10 rounds.
 **Input:** 16-byte plaintext `x[16]` and 16-byte key `k[16]`
 **Output:** 16-byte ciphertext `y[16]`
+
+1. Plaintext added with a round key derived from the 
