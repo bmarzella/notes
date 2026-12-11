@@ -4,14 +4,14 @@
 Looking at 128-bit key with 10 rounds.
 **Input:** 16-byte plaintext `x[16]` and 16-byte key `k[16]`
 **Output:** 16-byte ciphertext `y[16]`
-## Overview
+### Overview
 1. Plaintext XOR'd with a round key derived from the main key
 2. Apply lookup table to each byte
 3. Diffusion
 	1. Permute bytes around
 	2. Transform bytes
 4. Repeat $r$ times.
-## Detailed Process
+### Detailed Process
 1. Plaintext is loaded into a matrix 
 2. Bitwise XOR with round key, resulting matrix filled with $a_{0}, a_{1} \dots$
 3. Fetch S-Box (lookup table) values for each matrix array, build $b$ matrix
@@ -28,5 +28,6 @@ Assuming we have physical access and can analyse power trace:
 ### Detailed Process
 1. Pass plaintext `x` in, yields power trace `p(t)` (and encryption result though we don't really need it).
 2. Repeat for different values of `x`, at least 8 times.
-3. By looking at the power trace, we can read MSB of 
+3. If we see the branch in the power trace, we know that the MSB of the byte entering `xtime()` was `1` and conversley we know if it is `0`
+4. 
 
