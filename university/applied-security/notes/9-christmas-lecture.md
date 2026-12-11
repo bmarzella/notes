@@ -13,3 +13,4 @@
 	1. Could install a magnet in the actual board, looks perfectly fine but enables a backdoor
 	2. Could capture signal between token and lock, as well as obtaining microcontrollers rom doors that are always unlocked (so no one noticed they were gone)
 		1. Microcontrollers vulnerable to UV attack
+		2. Reverse engineer yields installation-wide key 
