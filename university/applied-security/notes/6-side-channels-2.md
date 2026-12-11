@@ -32,5 +32,4 @@ Assuming we have physical access and can analyse power trace:
 	- This halves the key space for this one byte
 4. Repeat with a new value of `x`. Now 1/4 key space. After 8 repetitions (in a perfect world), we've narrowed down the key bit to only one possibility!
 ### Mitigations
-
-
+Normally, the attack succeeds in about 10 
