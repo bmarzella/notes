@@ -13,15 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "applied-security/notes/5-side-channels-1.md",
+                "file": "applied-security/notes/8-bench-test-prep.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "5-side-channels-1"
+              "title": "8-bench-test-prep"
+            }
+          },
+          {
+            "id": "f25d313e3fae0aa7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "applied-security/notes/9-christmas-lecture.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "9-christmas-lecture"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -83,8 +98,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 303.8999938964844,
-    "collapsed": true
+    "width": 303.8999938964844
   },
   "right": {
     "id": "6746306fa571459e",
@@ -212,10 +226,13 @@
       "slide-note:Slide Note Block Generator": false
     }
   },
-  "active": "f83ce1c40ad46961",
+  "active": "f25d313e3fae0aa7",
   "lastOpenFiles": [
-    "applied-security/lectures/week17-side-channels-1.pdf",
+    "applied-security/notes/1-buffer-overflows.md",
+    "applied-security/notes/9-christmas-lecture.md",
+    "applied-security/notes/8-bench-test-prep.md",
     "applied-security/notes/5-side-channels-1.md",
+    "applied-security/lectures/week17-side-channels-1.pdf",
     "applied-security/notes/4-iot-hacking.md",
     "cryptography/symmetric-cryptography/notes/14-hash-constructions.md",
     "Pasted image 20261210125220.png",
@@ -229,7 +246,6 @@
     "slides/authenticated_encryption_lecture_14.pdf",
     "images/Pasted image 20261204145751.png",
     "slides/week20-bench-test-prep.pdf",
-    "applied-security/notes/8-bench-test-prep.md",
     "images/Pasted image 20261204134324.png",
     "cryptography/symmetric-cryptography/to-do.md",
     "images/Pasted image 20261202124212.png",
@@ -256,7 +272,6 @@
     "cryptography/symmetric-cryptography/notes/4. semantic-security.md",
     "cryptography/symmetric-cryptography/notes/1. intro-to-crypto.md",
     "cryptography/symmetric-cryptography/notes/5. psuedorandom-generators-and-stream-ciphers.md",
-    "applied-security/notes/7-fault-injection.md",
     "applied-security/lectures/week19-fault-injection(1).pdf",
     "digital-humanities/computational-modeling-in-humanities/lectures/COMP3781_08(1).pdf"
   ]
