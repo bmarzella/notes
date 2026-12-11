@@ -27,8 +27,8 @@ Assuming we have physical access and can analyse power trace:
 4. Repeat for each key byte separately
 ### Detailed Process
 1. Pass plaintext `x` in, yields power trace `p(t)` (and encryption result though we don't really need it).
-2. Repeat for different values of `x`, at least 8 times.
-3. If we see the branch in the power trace, we know that the MSB of the byte entering `xtime()` was `1` and conversely we know if it is `0`.
-4. Doesn't directly yield key bit, however, we know plaintext, so we can brute force only the 256 relevant key bits and discard any that wouldn't work.
-	
+2. If we see the branch in the power trace, we know that the MSB of the byte entering `xtime()` was `1` and conversely we know if it is `0`.
+3. Doesn't directly yield key bit, however, we know plaintext, so we can brute force only the 256 relevant key bits and discard any that wouldn't work.
+	- This halves the key space for this one byte
+4. Repeat with a new value of `x`. Now 1/4 key space. 
 
