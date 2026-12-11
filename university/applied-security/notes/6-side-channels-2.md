@@ -18,15 +18,14 @@ Looking at 128-bit key with 10 rounds.
 4. Matrix bytes are moved around
 	1. Not sure how as a whole, don't think it matters 
 	2. `xtime()` is a sub-process. Takes a byte, left shifts by one (doubling), if the most significant bit (MSB) was `0`, then return. If it was `1`, that `1` has just fallen off. We XOR by `0x1B` (`=0001 1011` or `27`, this number wraps the byte with added diffusion) 
-	3. Important part, the byte being ran through `xtime()` is dependent on the key, so the **branch is indirectly influenced by the key**, opening up the opportunity for a timing attack.
+	3. Important part, the byte being ran through `xtime()` is dependent on the key, so the **branch is indirectly influenced by the key**, opening up the opportunity for a simple power-trace attack.
 ## SPA-like Attack on `xtime()`
 Assuming we have physical access and can analyse power trace:
 1. Observe program flow in power trace
 2. Look at `xtime(B0)` 
 3. Recover key byte
 4. Repeat for each key byte separately
-
-Smartcard:
+### Detailed Process
 1. Pass plaintext `x` in, yields power trace `p(t)` (and encryption result though we don't really need it).
 2. Repeat for different values of `x`, at least 8 times.
 3. By looking at the power trace, we can read MSB of 
