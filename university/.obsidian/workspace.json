@@ -25,18 +25,34 @@
             "id": "3f32ff2aa653f5c1",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "cryptography/symmetric-cryptography/notes/20-summary.md",
-                "mode": "source",
-                "source": false
+                "file": "slides/Summary slides - Tagged.pdf"
               },
-              "icon": "lucide-file",
-              "title": "20-summary"
+              "icon": "lucide-file-text",
+              "title": "Summary slides - Tagged"
             }
           }
         ],
         "currentTab": 1
+      },
+      {
+        "id": "e9a174b567d9cbfa",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7f104c5e0728a143",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "slides/Summary slides - Tagged.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Summary slides - Tagged"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -226,10 +242,14 @@
       "slide-note:Slide Note Block Generator": false
     }
   },
-  "active": "eaf23f3a502c1941",
+  "active": "7f104c5e0728a143",
   "lastOpenFiles": [
-    "cryptography/symmetric-cryptography/notes/18-password-hashing.md",
+    "slides/stream_ciphers_lecture_2.pdf",
+    "slides/week20-bench-test-prep.pdf",
+    "slides/WS1 (1).pdf",
     "cryptography/symmetric-cryptography/notes/20-summary.md",
+    "slides/Summary slides - Tagged.pdf",
+    "cryptography/symmetric-cryptography/notes/18-password-hashing.md",
     "applied-security/notes/8-bench-test-prep.md",
     "applied-security/notes/6-side-channels-2.md",
     "slides/week18-side-channels-aes(1).pdf",
@@ -249,7 +269,6 @@
     "images/password_hashing_lecture_15.pdf",
     "slides/authenticated_encryption_lecture_14.pdf",
     "images/Pasted image 20261204145751.png",
-    "slides/week20-bench-test-prep.pdf",
     "images/Pasted image 20261204134324.png",
     "cryptography/symmetric-cryptography/to-do.md",
     "images/Pasted image 20261202124212.png",
@@ -269,10 +288,7 @@
     "cryptography/symmetric-cryptography/notes/7-block-ciphers.md",
     "cryptography/symmetric-cryptography/notes/6-linear-feedback-shift-registers.md",
     "cryptography/symmetric-cryptography/notes/9-aes.md",
-    "cryptography/symmetric-cryptography/notes/0-lecture-notes.pdf",
     "cryptography/symmetric-cryptography/notes/3. perfect-cryptosystems.md",
-    "cryptography/symmetric-cryptography/notes/2. historical-cryptosystems.md",
-    "cryptography/symmetric-cryptography/labs/1-differential-cryptoanalysis.md",
-    "applied-security/lectures/week19-fault-injection(1).pdf"
+    "cryptography/symmetric-cryptography/notes/2. historical-cryptosystems.md"
   ]
 }
