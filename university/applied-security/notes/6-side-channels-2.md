@@ -30,5 +30,7 @@ Assuming we have physical access and can analyse power trace:
 2. If we see the branch in the power trace, we know that the MSB of the byte entering `xtime()` was `1` and conversely we know if it is `0`.
 3. Doesn't directly yield key bit, however, we know plaintext, so we can brute force only the 256 relevant key bits and discard any that wouldn't work.
 	- This halves the key space for this one byte
-4. Repeat with a new value of `x`. Now 1/4 key space. 
+4. Repeat with a new value of `x`. Now 1/4 key space. After 8 repetitions, we've narrowed down the key bit to only one possibility!
+### Mitigations
+
 
