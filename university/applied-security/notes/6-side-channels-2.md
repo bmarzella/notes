@@ -27,6 +27,6 @@ Assuming we have physical access and can analyse power trace:
 
 Smartcard:
 1. Pass plaintext `x` in, yields power trace `p(t)` (and encryption result though we don't really need it).
-2. Repeat for different values of `x`, at least 8 times f
-3. 
+2. Repeat for different values of `x`, at least 8 times.
+3. By looking at the power trace, we can read  
 
