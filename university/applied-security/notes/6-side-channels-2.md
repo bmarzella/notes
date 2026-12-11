@@ -17,8 +17,8 @@ Looking at 128-bit key with 10 rounds.
 3. Fetch S-Box (lookup table) values for each matrix array, build $b$ matrix
 4. Matrix bytes are moved around
 	1. Not sure how as a whole, don't think it matters 
-	2. `xtime()` is a sub-process. Takes a byte, left shifts by one (doubling), if the most significant bit (MSB) was `0`, then return. If it was `1`, that `1` has just fallen off. We XOR by `0x1B` (`=0001 1011` or `27`)  
-	3. Important part is that one of the sub-processes, `xtime()`, uses a branch that depends on the key, which makes it vulnerable to a timing attack.
+	2. `xtime()` is a sub-process. Takes a byte, left shifts by one (doubling), if the most significant bit (MSB) was `0`, then return. If it was `1`, that `1` has just fallen off. We XOR by `0x1B` (`=0001 1011` or `27`, this number wraps the byte with added diffusion) 
+	3. Important part, the byte being ran through `xtime()` 
 ## SPA-like Attack on `xtime()`
 Assuming we have physical access and can analyse power trace:
 1. Observe program flow in power trace
