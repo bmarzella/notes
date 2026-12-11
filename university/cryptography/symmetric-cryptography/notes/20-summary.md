@@ -11,3 +11,5 @@ Given a hash function H: {0,1}* → {0,1}^n , and a block cipher with encryption
 G(x,k) = E(H(x),k)
 - Essentially, function encrypts hash on key.
 ### 1. Show that the advantage of an adversary against H is no more than an adversary against G
+
+Adversary against H, A, gets an input and m
