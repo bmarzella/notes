@@ -101,7 +101,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 303.8999938964844
+    "width": 303.8999938964844,
+    "collapsed": true
   },
   "right": {
     "id": "6746306fa571459e",
@@ -229,10 +230,10 @@
       "slide-note:Slide Note Block Generator": false
     }
   },
-  "active": "7f104c5e0728a143",
+  "active": "3f32ff2aa653f5c1",
   "lastOpenFiles": [
-    "Untitled.md",
     "cryptography/symmetric-cryptography/notes/20-summary.md",
+    "Untitled.md",
     "cryptography/symmetric-cryptography/notes/18-password-hashing.md",
     "slides/Summary slides - Tagged.pdf",
     "slides/stream_ciphers_lecture_2.pdf",
