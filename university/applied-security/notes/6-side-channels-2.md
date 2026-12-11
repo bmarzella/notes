@@ -5,6 +5,7 @@ Looking at 128-bit key with 10 rounds.
 **Input:** 16-byte plaintext `x[16]` and 16-byte key `k[16]`
 **Output:** 16-byte ciphertext `y[16]`
 
+## Overview
 1. Plaintext XOR'd with a round key derived from the main key
 2. Apply lookup table to each byte
 3. Diffusion
@@ -12,5 +13,7 @@ Looking at 128-bit key with 10 rounds.
 	2. Transform bytes
 4. Repeat $r$ times.
 
-### 1. Load Plaintext
-Plaintext is loaded into a ma
+## Detailed Process
+1. Plaintext is loaded into a matrix 
+2. Bitwise XOR with round key
+3. 
