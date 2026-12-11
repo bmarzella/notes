@@ -230,12 +230,12 @@
       "slide-note:Slide Note Block Generator": false
     }
   },
-  "active": "3f32ff2aa653f5c1",
+  "active": "7f104c5e0728a143",
   "lastOpenFiles": [
+    "slides/Summary slides - Tagged.pdf",
     "cryptography/symmetric-cryptography/notes/20-summary.md",
     "Untitled.md",
     "cryptography/symmetric-cryptography/notes/18-password-hashing.md",
-    "slides/Summary slides - Tagged.pdf",
     "slides/stream_ciphers_lecture_2.pdf",
     "slides/week20-bench-test-prep.pdf",
     "slides/WS1 (1).pdf",
@@ -276,7 +276,6 @@
     "cryptography/symmetric-cryptography/notes/7-block-ciphers.md",
     "cryptography/symmetric-cryptography/notes/6-linear-feedback-shift-registers.md",
     "cryptography/symmetric-cryptography/notes/9-aes.md",
-    "cryptography/symmetric-cryptography/notes/3. perfect-cryptosystems.md",
-    "cryptography/symmetric-cryptography/notes/2. historical-cryptosystems.md"
+    "cryptography/symmetric-cryptography/notes/3. perfect-cryptosystems.md"
   ]
 }
