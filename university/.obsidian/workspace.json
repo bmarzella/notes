@@ -4,71 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "83396fa45e081f4b",
+        "id": "0c6ec16c014a21a3",
         "type": "tabs",
         "children": [
           {
-            "id": "f83ce1c40ad46961",
+            "id": "eb33f3b023626b43",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "applied-security/notes/8-bench-test-prep.md",
+                "file": "cryptography/symmetric-cryptography/notes/18-password-hashing.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "8-bench-test-prep"
+              "title": "18-password-hashing"
             }
           },
           {
-            "id": "f25d313e3fae0aa7",
+            "id": "3f32ff2aa653f5c1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "applied-security/notes/5-side-channels-1.md",
+                "file": "cryptography/symmetric-cryptography/notes/20-summary.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "5-side-channels-1"
-            }
-          },
-          {
-            "id": "19dbe81b7d961d51",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "applied-security/notes/6-side-channels-2.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "6-side-channels-2"
+              "title": "20-summary"
             }
           }
         ],
-        "currentTab": 2
-      },
-      {
-        "id": "73b0cf2ccd80f1e0",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "81207541a67183c2",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "slides/week18-side-channels-aes(1).pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "week18-side-channels-aes(1)"
-            }
-          }
-        ]
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -130,8 +98,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 303.8999938964844,
-    "collapsed": true
+    "width": 303.8999938964844
   },
   "right": {
     "id": "6746306fa571459e",
@@ -259,13 +226,15 @@
       "slide-note:Slide Note Block Generator": false
     }
   },
-  "active": "19dbe81b7d961d51",
+  "active": "eaf23f3a502c1941",
   "lastOpenFiles": [
-    "slides/week18-side-channels-aes(1).pdf",
+    "cryptography/symmetric-cryptography/notes/18-password-hashing.md",
+    "cryptography/symmetric-cryptography/notes/20-summary.md",
+    "applied-security/notes/8-bench-test-prep.md",
     "applied-security/notes/6-side-channels-2.md",
+    "slides/week18-side-channels-aes(1).pdf",
     "applied-security/notes/5-side-channels-1.md",
     "applied-security/notes/7-fault-injection.md",
-    "applied-security/notes/8-bench-test-prep.md",
     "applied-security/notes/9-christmas-lecture.md",
     "applied-security/notes/1-buffer-overflows.md",
     "applied-security/lectures/week17-side-channels-1.pdf",
@@ -276,7 +245,6 @@
     "cryptography/symmetric-cryptography/notes/13-random-oracle.md",
     "cryptography/symmetric-cryptography/notes/13-hash-functions.md",
     "slides/hash_functions_lecture_10(1).pdf",
-    "cryptography/symmetric-cryptography/notes/18-password-hashing.md",
     "cryptography/symmetric-cryptography/notes/17-authenticated-encryption.md",
     "images/password_hashing_lecture_15.pdf",
     "slides/authenticated_encryption_lecture_14.pdf",
