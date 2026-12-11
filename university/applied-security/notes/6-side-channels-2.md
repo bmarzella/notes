@@ -7,4 +7,10 @@ Looking at 128-bit key with 10 rounds.
 
 1. Plaintext XOR'd with a round key derived from the main key
 2. Apply lookup table to each byte
-3. 
+3. Diffusion
+	1. Permute bytes around
+	2. Transform bytes
+4. Repeat $r$ times.
+
+### 1. Load Plaintext
+Plaintext is loaded into a ma
