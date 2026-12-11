@@ -17,4 +17,5 @@ Looking at 128-bit key with 10 rounds.
 1. Plaintext is loaded into a matrix 
 2. Bitwise XOR with round key, resulting matrix filled with $a_{0}, a_{1} \dots$
 3. Fetch S-Box (lookup table) values for each matrix array, build $b$ matrix
-4. 
+4. Matrix bytes are moved around
+5. 
