@@ -1,5 +1,4 @@
 https://kasper-oswald.de/gb/
-
 # Remote Keyless Entry
 1. Fixed codes can be sniffed and replayed
 	- Garage doors, simple christmas lights
@@ -21,4 +20,4 @@ https://kasper-oswald.de/gb/
 	2. Capturing data allows computation of key
 ### RFID Cards
 1. Reader sends message asking for unique identifier to card first, card responds with UID
-2. 
+2. Reader asks for a challenge from card, card generates a random number, reader
