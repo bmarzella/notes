@@ -51,6 +51,24 @@
           }
         ],
         "currentTab": 2
+      },
+      {
+        "id": "73b0cf2ccd80f1e0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "81207541a67183c2",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "slides/week18-side-channels-aes(1).pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "week18-side-channels-aes(1)"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -112,7 +130,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 303.8999938964844
+    "width": 303.8999938964844,
+    "collapsed": true
   },
   "right": {
     "id": "6746306fa571459e",
@@ -240,11 +259,11 @@
       "slide-note:Slide Note Block Generator": false
     }
   },
-  "active": "eaf23f3a502c1941",
+  "active": "19dbe81b7d961d51",
   "lastOpenFiles": [
     "slides/week18-side-channels-aes(1).pdf",
-    "applied-security/notes/5-side-channels-1.md",
     "applied-security/notes/6-side-channels-2.md",
+    "applied-security/notes/5-side-channels-1.md",
     "applied-security/notes/7-fault-injection.md",
     "applied-security/notes/8-bench-test-prep.md",
     "applied-security/notes/9-christmas-lecture.md",
@@ -286,7 +305,6 @@
     "cryptography/symmetric-cryptography/notes/3. perfect-cryptosystems.md",
     "cryptography/symmetric-cryptography/notes/2. historical-cryptosystems.md",
     "cryptography/symmetric-cryptography/labs/1-differential-cryptoanalysis.md",
-    "applied-security/lectures/week19-fault-injection(1).pdf",
-    "digital-humanities/computational-modeling-in-humanities/lectures/COMP3781_08(1).pdf"
+    "applied-security/lectures/week19-fault-injection(1).pdf"
   ]
 }
