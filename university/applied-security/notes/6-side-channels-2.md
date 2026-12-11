@@ -37,4 +37,6 @@ To mitigate, we can implement `xtime()` as:
 ```c
 (( y << 1) ^ ((( y >> 7) & 1) * 0x11b))
 ```
-Without going into too much detail, this results in the same thing, but will always execute regardless of the value of the MSB
+Without going into too much detail, this results in the same thing, but will always execute regardless of the value of the MSB.
+
+Compilers might try to optimise and re-introduce the branch, so check 
