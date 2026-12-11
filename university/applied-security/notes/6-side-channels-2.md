@@ -21,5 +21,10 @@ Looking at 128-bit key with 10 rounds.
 ## SPA-like Attack on `xtime()`
 Assuming we have physical access and can analyse power trace:
 1. Observe program flow in power trace
-2. If we look at `xtime(B0)` 
+2. Look at `xtime(B0)` 
+3. Recover key byte
+4. Repeat for each key byte separately
+
+Smartcard:
+1. Pass plaintext `x` i
 
