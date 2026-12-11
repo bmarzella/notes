@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "cryptography/symmetric-cryptography/notes/20-summary.md",
+                "file": "cryptography/symmetric-cryptography/notes/18-password-hashing.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "20-summary"
+              "title": "18-password-hashing"
             }
           }
         ]
@@ -231,8 +231,8 @@
   },
   "active": "7f104c5e0728a143",
   "lastOpenFiles": [
-    "cryptography/symmetric-cryptography/notes/18-password-hashing.md",
     "cryptography/symmetric-cryptography/notes/20-summary.md",
+    "cryptography/symmetric-cryptography/notes/18-password-hashing.md",
     "slides/Summary slides - Tagged.pdf",
     "slides/stream_ciphers_lecture_2.pdf",
     "slides/week20-bench-test-prep.pdf",
