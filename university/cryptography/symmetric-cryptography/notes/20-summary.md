@@ -12,4 +12,5 @@ G(x,k) = E(H(x),k)
 - Essentially, function encrypts hash on key.
 ### 1. Show that the advantage of an adversary against H is no more than an adversary against G
 
-Adversary against H, A, gets an input and m
+Adversary against H, A, gets an input and must find a different input that collides.
+Adversary against G, B, gets a
