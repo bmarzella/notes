@@ -28,6 +28,6 @@ Assuming we have physical access and can analyse power trace:
 ### Detailed Process
 1. Pass plaintext `x` in, yields power trace `p(t)` (and encryption result though we don't really need it).
 2. Repeat for different values of `x`, at least 8 times.
-3. If we see the branch in the power trace, we know that the MSB of the byte entering `xtime()` was `1` and conversley we know if it is `0`
-4. 
+3. If we see the branch in the power trace, we know that the MSB of the byte entering `xtime()` was `1` and conversely we know if it is `0`.
+4. Doesn't directly yield 
 
