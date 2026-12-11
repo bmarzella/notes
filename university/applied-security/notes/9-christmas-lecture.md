@@ -9,4 +9,4 @@
 		- Alternatively, crack a weak cipher
 	- Poor crypto is bad, but poor key management is worse!
 # Electronic Locking Systems
-- 
+- Lock + Hardware Token
