@@ -4,7 +4,6 @@
 Looking at 128-bit key with 10 rounds.
 **Input:** 16-byte plaintext `x[16]` and 16-byte key `k[16]`
 **Output:** 16-byte ciphertext `y[16]`
-
 ## Overview
 1. Plaintext XOR'd with a round key derived from the main key
 2. Apply lookup table to each byte
@@ -12,7 +11,6 @@ Looking at 128-bit key with 10 rounds.
 	1. Permute bytes around
 	2. Transform bytes
 4. Repeat $r$ times.
-
 ## Detailed Process
 1. Plaintext is loaded into a matrix 
 2. Bitwise XOR with round key, resulting matrix filled with $a_{0}, a_{1} \dots$
@@ -20,4 +18,4 @@ Looking at 128-bit key with 10 rounds.
 4. Matrix bytes are moved around
 	1. Not sure how this is done, not sure if it matters
 	2. Important part is that one of the sub-processes, `xtime()`, uses a branch that depends on the key, which makes it vulnerable to a timing attack.
-5. 
+## Attack One
