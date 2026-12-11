@@ -34,5 +34,7 @@ Assuming we have physical access and can analyse power trace:
 ### Mitigations
 Normally, the attack succeeds in about 10 traces, much more efficient than a cryptographic attack.
 To mitigate, we can implement `xtime()` as:
+```c
+(( y << 1) ^ ((( y >> 7) & 1) * 0x11b))
 ```
-```(( y << 1) ^ ((( y >> 7) & 1) * 0x11b))`
+Without going into too much detail, this results in the same thing, but will always execute regardless of the value of the MSB
