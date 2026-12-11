@@ -8,40 +8,27 @@
         "type": "tabs",
         "children": [
           {
-            "id": "eb33f3b023626b43",
+            "id": "7f104c5e0728a143",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "cryptography/symmetric-cryptography/notes/18-password-hashing.md",
+                "file": "cryptography/symmetric-cryptography/notes/20-summary.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "18-password-hashing"
-            }
-          },
-          {
-            "id": "3f32ff2aa653f5c1",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "slides/Summary slides - Tagged.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Summary slides - Tagged"
+              "title": "20-summary"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       },
       {
         "id": "e9a174b567d9cbfa",
         "type": "tabs",
         "children": [
           {
-            "id": "7f104c5e0728a143",
+            "id": "3f32ff2aa653f5c1",
             "type": "leaf",
             "state": {
               "type": "pdf",
@@ -114,7 +101,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 303.8999938964844
+    "width": 303.8999938964844,
+    "collapsed": true
   },
   "right": {
     "id": "6746306fa571459e",
@@ -244,11 +232,11 @@
   },
   "active": "7f104c5e0728a143",
   "lastOpenFiles": [
+    "slides/Summary slides - Tagged.pdf",
     "slides/stream_ciphers_lecture_2.pdf",
     "slides/week20-bench-test-prep.pdf",
     "slides/WS1 (1).pdf",
     "cryptography/symmetric-cryptography/notes/20-summary.md",
-    "slides/Summary slides - Tagged.pdf",
     "cryptography/symmetric-cryptography/notes/18-password-hashing.md",
     "applied-security/notes/8-bench-test-prep.md",
     "applied-security/notes/6-side-channels-2.md",
