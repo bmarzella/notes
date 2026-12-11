@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "applied-security/notes/9-christmas-lecture.md",
+                "file": "applied-security/notes/5-side-channels-1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "9-christmas-lecture"
+              "title": "5-side-channels-1"
             }
           }
         ],
@@ -228,9 +228,10 @@
   },
   "active": "f25d313e3fae0aa7",
   "lastOpenFiles": [
-    "applied-security/notes/1-buffer-overflows.md",
-    "applied-security/notes/9-christmas-lecture.md",
+    "applied-security/notes/7-fault-injection.md",
     "applied-security/notes/8-bench-test-prep.md",
+    "applied-security/notes/9-christmas-lecture.md",
+    "applied-security/notes/1-buffer-overflows.md",
     "applied-security/notes/5-side-channels-1.md",
     "applied-security/lectures/week17-side-channels-1.pdf",
     "applied-security/notes/4-iot-hacking.md",
@@ -271,7 +272,6 @@
     "cryptography/symmetric-cryptography/labs/1-differential-cryptoanalysis.md",
     "cryptography/symmetric-cryptography/notes/4. semantic-security.md",
     "cryptography/symmetric-cryptography/notes/1. intro-to-crypto.md",
-    "cryptography/symmetric-cryptography/notes/5. psuedorandom-generators-and-stream-ciphers.md",
     "applied-security/lectures/week19-fault-injection(1).pdf",
     "digital-humanities/computational-modeling-in-humanities/lectures/COMP3781_08(1).pdf"
   ]
