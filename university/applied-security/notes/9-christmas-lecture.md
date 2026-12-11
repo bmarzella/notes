@@ -20,4 +20,6 @@ https://kasper-oswald.de/gb/
 	2. Capturing data allows computation of key
 ### RFID Cards
 1. Reader sends message asking for unique identifier to card first, card responds with UID
-2. Reader asks for a challenge from card, card generates a random number, reader
+2. Reader asks for a challenge from card, card generates a random number, reader encrypts challenge and sends its own
+3. Card decrypts response and encrypts reader challenge and sends it back to reader
+4. Basically, public key encryption. No obvious vulns.
