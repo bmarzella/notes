@@ -3,3 +3,4 @@
 	- Garage doors, simple christmas lights
 2. Rolling codes
 	- Every time we press remote control, counter is incremented, encrypted and sent, prevents replay attacks (don't accept the same counter twice)
+	- Two attacksAttack key management or cipher
