@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "cryptography/symmetric-cryptography/notes/18-password-hashing.md",
+                "file": "cryptography/symmetric-cryptography/notes/20-summary.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "18-password-hashing"
+              "title": "20-summary"
             }
           }
         ]
@@ -231,6 +231,7 @@
   },
   "active": "7f104c5e0728a143",
   "lastOpenFiles": [
+    "Untitled.md",
     "cryptography/symmetric-cryptography/notes/20-summary.md",
     "cryptography/symmetric-cryptography/notes/18-password-hashing.md",
     "slides/Summary slides - Tagged.pdf",
