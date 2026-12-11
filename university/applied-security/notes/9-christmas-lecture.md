@@ -14,4 +14,6 @@
 	2. Could capture signal between token and lock, as well as obtaining microcontrollers rom doors that are always unlocked (so no one noticed they were gone)
 		1. Microcontrollers vulnerable to UV attack
 		2. Reverse engineer yields installation-wide key - attacking one lock yields all doors of institution!
-	3. Alternatively, break cryptog
+	3. Alternatively, break cryptography
+		1. Initiate some unsuccessful runs
+		2. Capturing data allows computation of key
