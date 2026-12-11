@@ -6,3 +6,7 @@
 	- Two attacks: Attack key management or cipher
 		- Eavesdrop and decode key signal
 		- Reverse engineer engine control unit yields universal secret for car manufacturer
+		- Alternatively, crack a weak cipher
+	- Poor crypto is bad, but poor key management is worse!
+# Electronic Locking Systems
+- 
