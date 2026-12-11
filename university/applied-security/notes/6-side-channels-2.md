@@ -19,5 +19,7 @@ Looking at 128-bit key with 10 rounds.
 	1. Not sure how this is done, not sure if it matters
 	2. Important part is that one of the sub-processes, `xtime()`, uses a branch that depends on the key, which makes it vulnerable to a timing attack.
 ## SPA-like Attack on `xtime()`
-Assuming we have physical access and can analyse power trace.
+Assuming we have physical access and can analyse power trace:
+1. Observe program flow in power trace
+2. If we look at `xtime(B0)` 
 
