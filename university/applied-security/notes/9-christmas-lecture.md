@@ -18,4 +18,5 @@
 	1. Initiate some unsuccessful runs
 	2. Capturing data allows computation of key
 ### RFID Cards
-1. Reader talks first
+1. Reader sends message asking for unique identifier to card first, card responds with UID
+2. 
