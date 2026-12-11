@@ -6,7 +6,6 @@ Previously
 - Encrpytion provides confidentiallity
 - MACs integrity
 - Often need both
-
 ## Encryption Forgeability Game
 
 - Essentially the same as the MAC game, but adversary produces a ciphertext and a tag instead of plaintext and a tag.

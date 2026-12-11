@@ -13,4 +13,5 @@ G(x,k) = E(H(x),k)
 ### 1. Show that the advantage of an adversary against H is no more than an adversary against G
 
 Adversary against H, A, gets an input and must find a different input that collides.
-Adversary against G, B, gets a
+Adversary against G, B, gets ?
+### 2.
