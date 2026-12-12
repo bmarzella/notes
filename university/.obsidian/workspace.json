@@ -230,10 +230,10 @@
       "slide-note:Slide Note Block Generator": false
     }
   },
-  "active": "1ed0cec85c33683c",
+  "active": "23af1ececa6a736c",
   "lastOpenFiles": [
-    "applied-security/notes/6-side-channels-2.md",
     "slides/week18-side-channels-aes(1).pdf",
+    "applied-security/notes/6-side-channels-2.md",
     "slides/Summary slides - Tagged.pdf",
     "cryptography/symmetric-cryptography/notes/20-summary.md",
     "cryptography/symmetric-cryptography/to-do.md",

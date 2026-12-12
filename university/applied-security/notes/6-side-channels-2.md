@@ -40,3 +40,4 @@ Without going into too much detail, this results in the same thing, but will alw
 
 Compilers might try to optimise and re-introduce the branch, so make sure that doesn't happen! Also exploitable if a CPU doesn't take constant time for multiplications.
 On bigger CPUs, T-tables can be used (out of scope.)
+## Differential Timing Attack on `xtime()`
