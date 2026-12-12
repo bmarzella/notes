@@ -1,5 +1,4 @@
 ![[week18-side-channels-aes(1).pdf]]
-
 # AES
 Looking at 128-bit key with 10 rounds.
 **Input:** 16-byte plaintext `x[16]` and 16-byte key `k[16]`
