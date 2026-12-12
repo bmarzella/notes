@@ -1,3 +1,6 @@
+---
+handwriting-page-id: a5741a9e-1504-4493-a212-512b521510b1
+---
 1. Modes of operation
 2. CBC MAC
 3. prf swiching lemma

@@ -24,11 +24,11 @@
         ]
       },
       {
-        "id": "e9a174b567d9cbfa",
+        "id": "faf40149c6503b8a",
         "type": "tabs",
         "children": [
           {
-            "id": "3f32ff2aa653f5c1",
+            "id": "23af1ececa6a736c",
             "type": "leaf",
             "state": {
               "type": "pdf",
@@ -229,15 +229,16 @@
       "slide-note:Slide Note Block Generator": false
     }
   },
-  "active": "7f104c5e0728a143",
+  "active": "23af1ececa6a736c",
   "lastOpenFiles": [
-    "cryptography/symmetric-cryptography/notes/17-authenticated-encryption.md",
     "cryptography/symmetric-cryptography/notes/20-summary.md",
+    "cryptography/symmetric-cryptography/to-do.md",
+    "slides/Summary slides - Tagged.pdf",
+    "cryptography/symmetric-cryptography/notes/17-authenticated-encryption.md",
     "cryptography/symmetric-cryptography/notes/14-hash-constructions.md",
     "cryptography/symmetric-cryptography/notes/13-hash-functions.md",
     "cryptography/symmetric-cryptography/notes/13-random-oracle.md",
     "cryptography/symmetric-cryptography/notes/18-password-hashing.md",
-    "slides/Summary slides - Tagged.pdf",
     "Untitled.md",
     "slides/stream_ciphers_lecture_2.pdf",
     "slides/week20-bench-test-prep.pdf",
@@ -258,7 +259,6 @@
     "slides/authenticated_encryption_lecture_14.pdf",
     "images/Pasted image 20261204145751.png",
     "images/Pasted image 20261204134324.png",
-    "cryptography/symmetric-cryptography/to-do.md",
     "images/Pasted image 20261202124212.png",
     "images/Pasted image 20261202130758.png",
     "images/Pasted image 20261202130746.png",
