@@ -44,4 +44,7 @@ On bigger CPUs, T-tables can be used (out of scope.)
 Even with the above fix, `xtime` results in non-constant execution across the entire AES process. 
 If we assume the rest of the process is constant time, we'll call it $T_{\text{rest}}$, then $AES_k(x)$ takes $T_{\text{rest}}$ + total time for all `xtime`s.
 
-1. Give input $x$, get out $AES_{k}(x)}$
+1. Give input $x$, get out $AES_{k}(x)$ and runtime $T$
+2. Repeat many times for different inputs and collect their respective runtimes
+### Detailed Process
+Similarly to the previous attack:
