@@ -48,3 +48,7 @@ If we assume the rest of the process is constant time, we'll call it $T_{\text{r
 2. Repeat many times for different inputs and collect their respective runtimes
 ### Detailed Process
 Similarly to the previous attack:
+- We attack byte-by-byte
+- Test all 256 candidates
+- Against many pairs
+- 
