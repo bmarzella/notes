@@ -51,4 +51,5 @@ Similarly to the previous attack:
 - We attack byte-by-byte
 - Test all 256 candidates
 - Against many pairs
-- 
+
+1. For each candidate key, we find what the MSB would be, and 
