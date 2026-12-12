@@ -20,26 +20,23 @@
               "icon": "lucide-file",
               "title": "20-summary"
             }
-          }
-        ]
-      },
-      {
-        "id": "faf40149c6503b8a",
-        "type": "tabs",
-        "children": [
+          },
           {
             "id": "23af1ececa6a736c",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "slides/Summary slides - Tagged.pdf"
+                "file": "applied-security/notes/6-side-channels-2.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "Summary slides - Tagged"
+              "icon": "lucide-file",
+              "title": "6-side-channels-2"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -231,9 +228,9 @@
   },
   "active": "23af1ececa6a736c",
   "lastOpenFiles": [
+    "slides/Summary slides - Tagged.pdf",
     "cryptography/symmetric-cryptography/notes/20-summary.md",
     "cryptography/symmetric-cryptography/to-do.md",
-    "slides/Summary slides - Tagged.pdf",
     "cryptography/symmetric-cryptography/notes/17-authenticated-encryption.md",
     "cryptography/symmetric-cryptography/notes/14-hash-constructions.md",
     "cryptography/symmetric-cryptography/notes/13-hash-functions.md",
