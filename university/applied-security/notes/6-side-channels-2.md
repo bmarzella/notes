@@ -41,4 +41,5 @@ Without going into too much detail, this results in the same thing, but will alw
 Compilers might try to optimise and re-introduce the branch, so make sure that doesn't happen! Also exploitable if a CPU doesn't take constant time for multiplications.
 On bigger CPUs, T-tables can be used (out of scope.)
 ## Differential Timing Attack on `xtime()`
-Even with the above fix, `xtime` results in non-constant execution across the entire AES process. If we assume the rest of the process is constant time, we'll 
+Even with the above fix, `xtime` results in non-constant execution across the entire AES process. If we assume the rest of the process is constant time, we'll call it $T_{\text{rest}}$, then:
+1. $AES_k(x)$ takes $T_{\te}$ 
