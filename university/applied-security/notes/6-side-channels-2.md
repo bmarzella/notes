@@ -59,5 +59,6 @@ Similarly to the previous attack:
 	3. Maximum difference must be the correct key byte.
 #### Why does this work?
 $$
-T(k,x) = T
+T(k,x) = T_{\text{xtime}}(k,x) + T_{\text{rest}}
 $$
+Total runtime is the sum of the time it takes 
