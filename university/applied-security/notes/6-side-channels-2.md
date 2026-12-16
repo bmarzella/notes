@@ -61,4 +61,4 @@ Similarly to the previous attack:
 $$
 T(k,x) = T_{\text{xtime}}(k,x) + T_{\text{rest}}
 $$
-Recall total runtime is the sum of the time it takes for the rest of AES, which is constant and therefore can be ignored, + time it takes for all `xtime`s. When we guess the key bit correctly, then when the MSB is `1`, the 
+Recall total runtime is the sum of the time it takes for the rest of AES, which is constant and therefore can be ignored, + time it takes for all `xtime`s. When we guess the key bit correctly, then when the MSB is `1`, the CPU will take an extra cycle and therefore the runtime should be longer than hen it is `0`, whereas when we guess wrong, there will be much less distinction.
