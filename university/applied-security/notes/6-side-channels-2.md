@@ -61,4 +61,4 @@ Similarly to the previous attack:
 $$
 T(k,x) = T_{\text{xtime}}(k,x) + T_{\text{rest}}
 $$
-Total runtime is the sum of the time it takes 
+Recall total runtime is the sum of the time it takes for the rest of AES, which is constant and therefore can be ignored. time it takes for all `xtime`s + 
