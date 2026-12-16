@@ -52,4 +52,5 @@ Similarly to the previous attack:
 - Test all 256 candidates
 - Against many pairs
 
-1. For each candidate key, we find what the MSB would be and sort them into two 
+1. For each candidate key, we find what the MSB would be and sort them into two "heaps" depending on MSB
+2. 
