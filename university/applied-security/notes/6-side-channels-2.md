@@ -53,6 +53,8 @@ Similarly to the previous attack:
 - Against many pairs
 
 1. Run AES on $n$ known plaintexts, time how long each takes.
-2. For each candidate key byte, colour the timings for the plaintext based on the MSB that guess would yield.
-3. This gives us 256 different colourings (as in, we colour each plaintext depending on what the resulting MSB would be), one of which is correct.
-4. For each 
+2. For each candidate key byte:
+	1. Colour the timings for the plaintext based on the MSB that guess would yield.
+	2. Average the timing for our two colours and calculate the delta, yields a score
+	3. Maximum 
+3. For each 
