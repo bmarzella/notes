@@ -53,4 +53,4 @@ Similarly to the previous attack:
 - Against many pairs
 
 1. For each candidate key, we find what the MSB would be and sort them into two "heaps" depending on MSB
-2. 
+2. Across enough valu
