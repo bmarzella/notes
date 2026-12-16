@@ -56,5 +56,5 @@ Similarly to the previous attack:
 2. For each candidate key byte:
 	1. Colour the timings for the plaintext based on the MSB that guess would yield.
 	2. Average the timing for our two colours and calculate the delta, yields a score
-	3. Maximum 
-3. For each 
+	3. Maximum difference must be the correct key byte.
+#### Why does this work?
