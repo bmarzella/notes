@@ -52,5 +52,6 @@ Similarly to the previous attack:
 - Test all 256 candidates
 - Against many pairs
 
-1. For each candidate key, we find what the MSB would be and sort them into two "heaps" depending on MSB
-2. This gives us a dataset of timings for each MSB, 
+1. Run AES on $n$ known plaintexts, time how long each takes.
+2. For each candidate key, we find what the MSB would be and sort them into two "heaps" depending on MSB
+3. This gives us a dataset of timings for each MSB, 
