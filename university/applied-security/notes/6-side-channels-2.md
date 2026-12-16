@@ -58,3 +58,6 @@ Similarly to the previous attack:
 	2. Average the timing for our two colours and calculate the delta, yields a score
 	3. Maximum difference must be the correct key byte.
 #### Why does this work?
+$$
+T(k,x) = T
+$$
