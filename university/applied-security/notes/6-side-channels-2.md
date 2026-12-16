@@ -61,4 +61,4 @@ Similarly to the previous attack:
 $$
 T(k,x) = T_{\text{xtime}}(k,x) + T_{\text{rest}}
 $$
-Recall total runtime is the sum of the time it takes for the rest of AES, which is constant and therefore can be ignored, + time it takes for all `xtime`s. When we guess the key bit correctly, then when the MSB is `1`, the CPU will take an extra cycle and therefore the runtime should be longer than hen it is `0`, whereas when we guess wrong, there will be much less distinction.
+Total runtime is the sum of the rest of AES (which is constant or independent noise) plus all `xtime` executions. When we guess the **key byte** correctly, our sorting into the `MSB = 0` and `MSB = 1` heaps matches what actually happened inside the CPU. Because `MSB = 1` takes slightly longer (e.g., an extra cycle), the `MSB = 1` heap has a noticeably higher average runtime than the `MSB = 0` heap, while all other `xtime` variations average out equally across both heaps. When we guess the key byte wrong, traces are sorted randomly into the two heaps, so their average runtimes show almost no difference.
