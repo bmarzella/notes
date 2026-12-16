@@ -54,5 +54,5 @@ Similarly to the previous attack:
 
 1. Run AES on $n$ known plaintexts, time how long each takes.
 2. For each candidate key byte, colour the timings for the plaintext based on the MSB that guess would yield.
-3. This gives us 256 different colourings, one of which is correct.
-4. 
+3. This gives us 256 different colourings (as in, we colour each plaintext depending on what the resulting MSB would be), one of which is correct.
+4. For each 
